@@ -1,0 +1,1001 @@
+order_id,customer_id,order_date,age,gender,city,membership,category,product,quantity,unit_price,discount_pct,sales_amount,payment_method,device,acquisition_channel,delivery_days,rating,returned
+ORD00001,CUST0048,22/02/2025,31,Female,Chennai,Silver,Electronics,Wireless Earbuds,2,1716.98,0,3433.96,Net Banking,Mobile App,Referral,9,1,No
+ORD00002,CUST0111,23/03/2025,39,Female,Mumbai,Regular,Beauty,Sunscreen,1,480.6,20,384.48,Debit Card,Website,Referral,6,3,No
+ORD00003,CUST0317,13/07/2025,41,Other,Nashik,Silver,Home & Kitchen,Mixer Grinder,2,2850.32,25,4275.48,UPI,Mobile Browser,Social Media,5,5,No
+ORD00004,CUST0182,21/08/2025,31,Other,Amravati,Silver,Home & Kitchen,Mixer Grinder,3,3053.75,5,8703.19,UPI,Mobile Browser,Social Media,6,3,No
+ORD00005,CUST0029,24/11/2025,32,Female,Bengaluru,Regular,Books,Programming Book,1,688.44,25,516.33,UPI,Mobile App,Referral,4,5,No
+ORD00006,CUST0288,23/08/2025,52,Male,Jaipur,Regular,Home & Kitchen,Water Bottle,2,444.17,20,710.67,Net Banking,Website,Email Campaign,3,3,No
+ORD00007,CUST0217,26/02/2025,56,Female,Hyderabad,Regular,Clothing,Jeans,1,1472,0,1472,Cash on Delivery,Mobile Browser,Email Campaign,3,5,No
+ORD00008,CUST0223,17/05/2025,28,Male,Pune,Platinum,Books,Fiction Novel,2,323.82,20,518.11,Debit Card,Mobile Browser,Social Media,6,3,No
+ORD00009,CUST0277,08/11/2025,51,Female,Jaipur,Regular,Books,Fiction Novel,3,337.98,10,912.55,UPI,Mobile App,Email Campaign,6,5,No
+ORD00010,CUST0273,13/02/2025,26,Female,Delhi,Platinum,Home & Kitchen,Water Bottle,1,491.92,20,393.54,Credit Card,Website,Referral,2,5,No
+ORD00011,CUST0344,20/12/2025,59,Male,Delhi,Gold,Books,Business Book,4,662.62,15,2252.91,Cash on Delivery,Mobile App,Social Media,5,4,No
+ORD00012,CUST0017,23/04/2025,39,Female,Chennai,Regular,Clothing,T-Shirt,1,669.13,0,669.13,Cash on Delivery,Mobile App,Referral,1,3,No
+ORD00013,CUST0028,18/02/2025,61,Other,Mumbai,Regular,Clothing,Sneakers,1,2208.92,5,2098.47,Debit Card,Mobile App,Social Media,7,3,No
+ORD00014,CUST0282,25/08/2025,24,Female,Chennai,Gold,Clothing,Jeans,1,1489.34,0,1489.34,UPI,Mobile App,Social Media,2,4,No
+ORD00015,CUST0233,26/03/2025,36,Male,Chennai,Silver,Beauty,Hair Dryer,1,1635.33,20,1308.26,Cash on Delivery,Mobile App,Social Media,7,3,No
+ORD00016,CUST0081,10/06/2025,21,Other,Mumbai,Gold,Home & Kitchen,Water Bottle,4,462.34,10,1664.42,UPI,Mobile Browser,Organic Search,8,4,No
+ORD00017,CUST0299,01/11/2025,54,Other,Bengaluru,Platinum,Clothing,Sneakers,1,2410.9,0,2410.9,Credit Card,Mobile Browser,Email Campaign,2,4,No
+ORD00018,CUST0319,11/06/2025,54,Female,Mumbai,Silver,Clothing,Formal Shirt,1,1362.1,5,1293.99,Net Banking,Website,Social Media,2,1,No
+ORD00019,CUST0154,06/10/2025,60,Female,Nagpur,Regular,Home & Kitchen,Mixer Grinder,3,2747.63,0,8242.89,UPI,Mobile Browser,Referral,9,1,No
+ORD00020,CUST0129,18/12/2025,21,Female,Hyderabad,Gold,Clothing,Formal Shirt,1,1230.24,5,1168.73,UPI,Mobile App,Email Campaign,5,4,No
+ORD00021,CUST0077,15/10/2025,52,Female,Bengaluru,Silver,Clothing,Formal Shirt,1,1296.36,15,1101.91,Credit Card,Website,Social Media,2,5,No
+ORD00022,CUST0342,21/01/2025,24,Male,Chennai,Gold,Electronics,Bluetooth Speaker,1,2652.67,25,1989.5,Cash on Delivery,Mobile Browser,Social Media,4,5,No
+ORD00023,CUST0211,13/01/2025,60,Other,Nashik,Regular,Clothing,Jeans,4,1725.39,20,5521.25,UPI,Website,Organic Search,6,5,No
+ORD00024,CUST0143,27/04/2025,22,Male,Bengaluru,Silver,Beauty,Sunscreen,1,551.03,5,523.48,Cash on Delivery,Mobile Browser,Referral,4,4,No
+ORD00025,CUST0224,16/05/2025,56,Other,Mumbai,Regular,Home & Kitchen,Mixer Grinder,1,3117.77,0,3117.77,Net Banking,Mobile App,Email Campaign,7,4,No
+ORD00026,CUST0170,10/12/2025,57,Male,Mumbai,Silver,Electronics,Power Bank,1,1324.35,10,1191.91,Debit Card,Mobile Browser,Email Campaign,7,2,No
+ORD00027,CUST0316,04/08/2025,54,Male,Hyderabad,Silver,Beauty,Moisturizer,1,405.32,0,405.32,UPI,Website,Email Campaign,7,5,No
+ORD00028,CUST0087,15/08/2025,60,Female,Amravati,Silver,Clothing,Sneakers,2,2273.62,5,4319.88,Net Banking,Website,Organic Search,4,4,No
+ORD00029,CUST0323,06/05/2025,54,Female,Hyderabad,Silver,Clothing,Formal Shirt,1,1226.95,0,1226.95,Credit Card,Mobile App,Organic Search,2,4,Yes
+ORD00030,CUST0063,26/08/2025,47,Female,Delhi,Silver,Electronics,Power Bank,1,1292.29,10,1163.06,Net Banking,Mobile Browser,Email Campaign,4,5,No
+ORD00031,CUST0142,01/09/2025,51,Male,Nashik,Regular,Beauty,Hair Dryer,2,1530.8,20,2449.28,UPI,Mobile Browser,Email Campaign,4,5,No
+ORD00032,CUST0033,19/03/2025,44,Male,Bengaluru,Silver,Clothing,Formal Shirt,1,1425.41,0,1425.41,Cash on Delivery,Mobile App,Social Media,3,5,No
+ORD00033,CUST0153,22/10/2025,42,Male,Chennai,Gold,Beauty,Hair Dryer,3,1542.75,10,4165.43,Net Banking,Mobile Browser,Social Media,1,5,No
+ORD00034,CUST0066,09/12/2025,57,Other,Pune,Gold,Beauty,Sunscreen,1,503.42,5,478.25,Net Banking,Mobile Browser,Organic Search,7,5,No
+ORD00035,CUST0195,14/07/2025,35,Male,Amravati,Gold,Electronics,Power Bank,1,1201.89,0,1201.89,Cash on Delivery,Mobile App,Referral,8,4,No
+ORD00036,CUST0011,21/01/2025,57,Female,Nashik,Regular,Electronics,Bluetooth Speaker,1,2196.23,25,1647.17,UPI,Mobile Browser,Social Media,4,3,No
+ORD00037,CUST0056,28/02/2025,55,Female,Amravati,Silver,Beauty,Moisturizer,2,393.5,10,708.3,Cash on Delivery,Website,Social Media,3,5,No
+ORD00038,CUST0220,04/11/2025,60,Male,Mumbai,Silver,Electronics,Smart Watch,1,3423.83,20,2739.06,Debit Card,Mobile App,Direct,1,4,No
+ORD00039,CUST0334,24/08/2025,35,Other,Chennai,Gold,Beauty,Face Wash,1,244.92,20,195.94,Cash on Delivery,Website,Referral,7,3,No
+ORD00040,CUST0173,19/08/2025,19,Male,Bengaluru,Regular,Home & Kitchen,Cookware Set,3,2057.25,0,6171.75,Credit Card,Website,Email Campaign,8,4,No
+ORD00041,CUST0209,06/01/2025,49,Other,Nashik,Silver,Home & Kitchen,Cookware Set,3,2003.09,5,5708.81,Cash on Delivery,Website,Organic Search,4,2,No
+ORD00042,CUST0282,25/10/2025,39,Male,Delhi,Regular,Electronics,Bluetooth Speaker,1,2525.26,5,2399,Debit Card,Mobile App,Organic Search,9,3,No
+ORD00043,CUST0269,05/04/2025,56,Male,Mumbai,Gold,Clothing,Formal Shirt,1,1323.26,15,1124.77,Debit Card,Mobile App,Email Campaign,8,3,No
+ORD00044,CUST0252,28/01/2025,24,Female,Jaipur,Regular,Clothing,Formal Shirt,1,1322.76,5,1256.62,Cash on Delivery,Website,Email Campaign,3,4,No
+ORD00045,CUST0028,03/02/2025,27,Female,Jaipur,Platinum,Clothing,T-Shirt,1,708.23,0,708.23,UPI,Mobile App,Organic Search,2,4,No
+ORD00046,CUST0220,25/09/2025,37,Other,Jaipur,Regular,Books,Business Book,2,644.38,0,1288.76,UPI,Mobile App,Social Media,8,4,No
+ORD00047,CUST0145,02/01/2025,62,Male,Mumbai,Silver,Home & Kitchen,Mixer Grinder,1,2627.07,0,2627.07,Debit Card,Mobile Browser,Referral,8,3,No
+ORD00048,CUST0158,17/05/2025,56,Other,Jaipur,Platinum,Clothing,Sneakers,1,2088.81,0,2088.81,Cash on Delivery,Mobile App,Direct,2,2,No
+ORD00049,CUST0014,11/02/2025,23,Female,Jaipur,Silver,Home & Kitchen,Bedsheet Set,3,1111.11,10,3000,UPI,Mobile Browser,Email Campaign,7,5,No
+ORD00050,CUST0224,15/08/2025,58,Male,Mumbai,Regular,Books,Fiction Novel,2,328.49,10,591.28,Cash on Delivery,Website,Email Campaign,3,5,No
+ORD00051,CUST0166,25/07/2025,25,Male,Chennai,Gold,Electronics,Smart Watch,1,3368.35,5,3199.93,UPI,Mobile Browser,Referral,9,2,No
+ORD00052,CUST0282,13/09/2025,26,Male,Delhi,Gold,Beauty,Hair Dryer,1,1521.08,10,1368.97,Cash on Delivery,Mobile App,Organic Search,1,3,No
+ORD00053,CUST0061,28/07/2025,59,Female,Delhi,Platinum,Books,Programming Book,2,677.86,0,1355.72,Debit Card,Mobile Browser,Email Campaign,2,4,No
+ORD00054,CUST0142,16/07/2025,44,Male,Chennai,Regular,Beauty,Hair Dryer,4,1430.43,10,5149.55,UPI,Website,Email Campaign,9,1,No
+ORD00055,CUST0097,20/06/2025,62,Female,Jaipur,Regular,Books,Business Book,3,598.94,10,1617.14,Cash on Delivery,Mobile App,Email Campaign,9,4,No
+ORD00056,CUST0303,19/03/2025,39,Female,Delhi,Regular,Beauty,Hair Dryer,1,1569.02,15,1333.67,Cash on Delivery,Mobile App,Social Media,1,3,No
+ORD00057,CUST0346,16/11/2025,52,Male,Bengaluru,Silver,Beauty,Sunscreen,1,535.97,5,509.17,Cash on Delivery,Mobile Browser,Organic Search,2,5,No
+ORD00058,CUST0052,27/04/2025,46,Female,Amravati,Gold,Books,Fiction Novel,1,367.7,5,349.31,UPI,Website,Organic Search,7,5,No
+ORD00059,CUST0041,17/10/2025,57,Male,Jaipur,Silver,Home & Kitchen,Cookware Set,1,1770.85,10,1593.76,Cash on Delivery,Mobile Browser,Social Media,3,3,No
+ORD00060,CUST0301,27/08/2025,37,Other,Hyderabad,Silver,Clothing,Sneakers,2,2202.43,10,3964.37,Cash on Delivery,Website,Social Media,9,2,No
+ORD00061,CUST0338,01/06/2025,43,Male,Pune,Silver,Beauty,Hair Dryer,1,1475.85,5,1402.06,UPI,Mobile Browser,Direct,5,1,Yes
+ORD00062,CUST0322,14/11/2025,59,Female,Amravati,Gold,Home & Kitchen,Water Bottle,2,439.88,10,791.78,UPI,Mobile Browser,Email Campaign,3,4,No
+ORD00063,CUST0140,13/04/2025,28,Male,Delhi,Platinum,Clothing,T-Shirt,3,631.72,5,1800.4,Debit Card,Mobile Browser,Email Campaign,9,3,No
+ORD00064,CUST0188,13/12/2025,23,Male,Pune,Regular,Electronics,Power Bank,4,1117.16,25,3351.48,UPI,Website,Email Campaign,7,5,No
+ORD00065,CUST0332,30/04/2025,22,Other,Delhi,Gold,Home & Kitchen,Bedsheet Set,2,1217.55,0,2435.1,Debit Card,Mobile Browser,Direct,9,4,No
+ORD00066,CUST0344,01/03/2025,65,Other,Chennai,Regular,Electronics,Smart Watch,1,2906.2,25,2179.65,Credit Card,Website,Organic Search,9,3,No
+ORD00067,CUST0051,22/04/2025,61,Male,Chennai,Gold,Beauty,Hair Dryer,3,1442.31,10,3894.24,Debit Card,Mobile App,Direct,4,5,No
+ORD00068,CUST0171,16/02/2025,33,Female,Jaipur,Regular,Home & Kitchen,Water Bottle,4,498.95,15,1696.43,Net Banking,Mobile App,Referral,1,2,No
+ORD00069,CUST0277,02/01/2025,34,Female,Mumbai,Silver,Clothing,Jeans,1,1491.94,20,1193.55,UPI,Mobile App,Organic Search,3,5,No
+ORD00070,CUST0186,06/03/2025,50,Other,Mumbai,Regular,Home & Kitchen,Water Bottle,1,406.56,5,386.23,Credit Card,Mobile Browser,Organic Search,9,2,No
+ORD00071,CUST0228,03/09/2025,22,Female,Bengaluru,Silver,Books,Exam Guide,1,611.65,0,611.65,UPI,Mobile App,Email Campaign,7,5,No
+ORD00072,CUST0059,16/09/2025,59,Other,Chennai,Silver,Books,Exam Guide,1,567.28,5,538.92,Credit Card,Website,Direct,2,5,No
+ORD00073,CUST0192,18/02/2025,27,Other,Delhi,Regular,Clothing,Sneakers,1,2199.49,5,2089.52,UPI,Mobile App,Direct,6,5,No
+ORD00074,CUST0341,15/10/2025,45,Other,Pune,Platinum,Electronics,Bluetooth Speaker,2,2453.76,10,4416.77,Net Banking,Website,Email Campaign,2,4,No
+ORD00075,CUST0143,29/06/2025,54,Female,Hyderabad,Gold,Electronics,Smart Watch,1,3219.46,15,2736.54,Net Banking,Mobile Browser,Referral,6,3,No
+ORD00076,CUST0290,23/06/2025,60,Male,Mumbai,Regular,Electronics,Bluetooth Speaker,1,2304.29,15,1958.65,UPI,Mobile App,Referral,3,5,No
+ORD00077,CUST0080,16/06/2025,28,Other,Pune,Silver,Clothing,Sneakers,1,2144.99,5,2037.74,Debit Card,Website,Direct,2,5,No
+ORD00078,CUST0304,26/06/2025,49,Other,Amravati,Regular,Beauty,Hair Dryer,1,1421.14,10,1279.03,Cash on Delivery,Mobile Browser,Organic Search,5,5,No
+ORD00079,CUST0221,11/05/2025,29,Female,Hyderabad,Silver,Electronics,Smart Watch,1,3028.71,0,3028.71,Credit Card,Mobile Browser,Referral,2,1,No
+ORD00080,CUST0294,24/08/2025,43,Other,Hyderabad,Regular,Home & Kitchen,Mixer Grinder,1,2977.1,5,2828.24,Cash on Delivery,Mobile App,Email Campaign,6,4,No
+ORD00081,CUST0174,24/02/2025,32,Male,Nagpur,Regular,Clothing,Sneakers,2,2425.17,0,4850.34,UPI,Mobile Browser,Referral,7,2,No
+ORD00082,CUST0089,17/03/2025,56,Female,Mumbai,Regular,Clothing,Formal Shirt,1,1444.05,10,1299.64,Cash on Delivery,Website,Referral,3,3,No
+ORD00083,CUST0035,16/11/2025,48,Male,Amravati,Gold,Books,Business Book,2,656.43,10,1181.57,Net Banking,Mobile App,Email Campaign,6,3,No
+ORD00084,CUST0260,27/05/2025,42,Male,Jaipur,Silver,Books,Fiction Novel,1,349.8,0,349.8,UPI,Website,Referral,2,4,No
+ORD00085,CUST0044,19/08/2025,50,Other,Nagpur,Regular,Clothing,Formal Shirt,2,1313.39,25,1970.09,Cash on Delivery,Website,Referral,6,5,No
+ORD00086,CUST0332,23/06/2025,39,Female,Bengaluru,Regular,Books,Programming Book,1,771.36,5,732.79,Cash on Delivery,Website,Email Campaign,1,5,No
+ORD00087,CUST0044,29/06/2025,37,Other,Hyderabad,Silver,Books,Programming Book,1,719.74,0,719.74,Debit Card,Mobile App,Referral,7,3,No
+ORD00088,CUST0080,20/04/2025,22,Male,Mumbai,Silver,Electronics,Power Bank,1,1084.81,5,1030.57,Net Banking,Mobile Browser,Referral,8,3,No
+ORD00089,CUST0023,20/03/2025,44,Male,Nashik,Platinum,Electronics,Bluetooth Speaker,3,2486.32,10,6713.06,Net Banking,Website,Direct,3,5,No
+ORD00090,CUST0258,10/04/2025,51,Male,Nagpur,Gold,Clothing,Jeans,1,1724.64,10,1552.18,Net Banking,Mobile App,Email Campaign,8,2,No
+ORD00091,CUST0083,22/09/2025,35,Male,Chennai,Regular,Electronics,Power Bank,3,1226.4,0,3679.2,Cash on Delivery,Mobile App,Social Media,5,2,No
+ORD00092,CUST0015,11/07/2025,38,Female,Bengaluru,Gold,Beauty,Moisturizer,3,416.34,5,1186.57,Credit Card,Mobile App,Email Campaign,2,4,No
+ORD00093,CUST0281,10/02/2025,64,Other,Chennai,Regular,Beauty,Sunscreen,2,501.6,10,902.88,Debit Card,Mobile App,Email Campaign,4,5,No
+ORD00094,CUST0295,02/02/2025,33,Other,Nagpur,Regular,Electronics,Wireless Earbuds,1,1873.02,10,1685.72,UPI,Mobile Browser,Email Campaign,8,3,No
+ORD00095,CUST0260,04/07/2025,53,Female,Hyderabad,Gold,Clothing,Sneakers,1,2303.42,10,2073.08,UPI,Mobile Browser,Direct,9,4,No
+ORD00096,CUST0171,04/05/2025,26,Female,Bengaluru,Silver,Home & Kitchen,Cookware Set,2,1859.27,0,3718.54,Credit Card,Mobile Browser,Direct,2,5,No
+ORD00097,CUST0103,23/08/2025,20,Male,Amravati,Silver,Beauty,Sunscreen,2,456.94,15,776.8,Net Banking,Website,Email Campaign,4,2,No
+ORD00098,CUST0224,02/12/2025,43,Other,Delhi,Gold,Electronics,Smart Watch,1,3486.95,0,3486.95,Cash on Delivery,Website,Social Media,2,5,No
+ORD00099,CUST0093,12/02/2025,52,Male,Bengaluru,Regular,Beauty,Hair Dryer,1,1613.11,5,1532.45,Debit Card,Mobile Browser,Email Campaign,2,4,No
+ORD00100,CUST0223,29/06/2025,35,Other,Pune,Regular,Home & Kitchen,Bedsheet Set,2,1093.12,10,1967.62,Cash on Delivery,Website,Referral,6,4,No
+ORD00101,CUST0188,18/01/2025,41,Male,Jaipur,Regular,Clothing,T-Shirt,1,671.88,15,571.1,Credit Card,Mobile Browser,Direct,4,5,No
+ORD00102,CUST0059,07/07/2025,19,Other,Nagpur,Silver,Home & Kitchen,Cookware Set,1,1742.14,0,1742.14,Cash on Delivery,Mobile Browser,Organic Search,5,3,No
+ORD00103,CUST0232,22/12/2025,29,Other,Delhi,Platinum,Home & Kitchen,Cookware Set,2,1799.69,10,3239.44,Debit Card,Mobile Browser,Email Campaign,8,1,No
+ORD00104,CUST0063,25/12/2025,30,Female,Nashik,Gold,Electronics,Bluetooth Speaker,3,2609.52,15,6654.28,UPI,Website,Referral,6,4,No
+ORD00105,CUST0270,14/02/2025,44,Male,Jaipur,Regular,Books,Exam Guide,1,613.94,0,613.94,Debit Card,Mobile Browser,Organic Search,7,5,No
+ORD00106,CUST0067,10/10/2025,45,Other,Pune,Gold,Beauty,Hair Dryer,2,1463.69,20,2341.9,Net Banking,Mobile App,Email Campaign,3,5,No
+ORD00107,CUST0326,23/09/2025,53,Male,Nagpur,Silver,Clothing,Jeans,1,1689.68,5,1605.2,Net Banking,Mobile Browser,Organic Search,2,3,No
+ORD00108,CUST0289,16/11/2025,20,Female,Mumbai,Regular,Books,Programming Book,1,719.42,0,719.42,Net Banking,Website,Social Media,6,5,No
+ORD00109,CUST0208,07/10/2025,37,Male,Mumbai,Silver,Books,Business Book,2,544,20,870.4,Credit Card,Website,Direct,5,4,No
+ORD00110,CUST0067,13/06/2025,41,Other,Chennai,Regular,Beauty,Hair Dryer,1,1550.2,5,1472.69,Credit Card,Website,Organic Search,6,5,No
+ORD00111,CUST0082,16/07/2025,38,Other,Bengaluru,Regular,Home & Kitchen,Bedsheet Set,1,1013.43,5,962.76,Credit Card,Website,Referral,7,3,No
+ORD00112,CUST0181,21/07/2025,21,Female,Amravati,Silver,Beauty,Hair Dryer,3,1514.13,0,4542.39,Cash on Delivery,Website,Referral,4,3,No
+ORD00113,CUST0186,26/07/2025,53,Male,Mumbai,Regular,Electronics,Wireless Earbuds,1,1969.45,15,1674.03,Cash on Delivery,Mobile Browser,Email Campaign,7,2,No
+ORD00114,CUST0102,23/06/2025,56,Other,Hyderabad,Silver,Books,Fiction Novel,1,322.44,5,306.32,UPI,Mobile App,Social Media,6,5,No
+ORD00115,CUST0316,13/03/2025,65,Male,Jaipur,Regular,Home & Kitchen,Bedsheet Set,1,1026.04,20,820.83,Net Banking,Mobile Browser,Direct,6,3,No
+ORD00116,CUST0323,26/02/2025,19,Other,Delhi,Regular,Books,Exam Guide,1,497.01,5,472.16,Net Banking,Mobile Browser,Social Media,5,5,Yes
+ORD00117,CUST0057,14/07/2025,30,Female,Delhi,Regular,Electronics,Power Bank,1,1246.06,10,1121.45,Credit Card,Website,Social Media,4,1,No
+ORD00118,CUST0270,12/03/2025,42,Male,Nagpur,Regular,Beauty,Hair Dryer,3,1592.83,0,4778.49,Net Banking,Website,Referral,9,4,No
+ORD00119,CUST0107,13/10/2025,62,Other,Delhi,Regular,Home & Kitchen,Cookware Set,2,1790.37,0,3580.74,Debit Card,Mobile Browser,Email Campaign,5,5,No
+ORD00120,CUST0148,22/07/2025,63,Female,Bengaluru,Platinum,Home & Kitchen,Mixer Grinder,1,2854.61,20,2283.69,Debit Card,Mobile Browser,Direct,3,4,No
+ORD00121,CUST0343,20/05/2025,51,Female,Nashik,Regular,Clothing,Jeans,2,1535.44,10,2763.79,Cash on Delivery,Website,Direct,4,3,No
+ORD00122,CUST0165,28/07/2025,36,Other,Pune,Gold,Electronics,Smart Watch,1,3267.45,20,2613.96,UPI,Mobile Browser,Referral,8,2,No
+ORD00123,CUST0204,01/04/2025,49,Female,Amravati,Gold,Clothing,T-Shirt,3,610.03,20,1464.07,UPI,Website,Referral,1,5,Yes
+ORD00124,CUST0240,25/11/2025,35,Female,Mumbai,Regular,Books,Fiction Novel,3,340.8,10,920.16,Cash on Delivery,Mobile Browser,Email Campaign,8,3,No
+ORD00125,CUST0045,09/04/2025,43,Other,Mumbai,Regular,Clothing,T-Shirt,2,698.08,10,1256.54,Credit Card,Website,Email Campaign,7,5,No
+ORD00126,CUST0185,18/06/2025,62,Female,Pune,Silver,Clothing,T-Shirt,1,618.68,15,525.88,Cash on Delivery,Website,Social Media,1,3,No
+ORD00127,CUST0245,08/07/2025,27,Male,Jaipur,Regular,Beauty,Moisturizer,2,437.02,20,699.23,Net Banking,Website,Referral,4,5,No
+ORD00128,CUST0289,27/09/2025,25,Female,Chennai,Gold,Clothing,Jeans,2,1649.73,15,2804.54,Credit Card,Mobile Browser,Referral,6,2,No
+ORD00129,CUST0029,16/04/2025,47,Female,Chennai,Regular,Clothing,Jeans,1,1623.16,0,1623.16,Net Banking,Mobile App,Referral,8,2,No
+ORD00130,CUST0033,22/04/2025,52,Female,Mumbai,Platinum,Beauty,Moisturizer,2,414.59,15,704.8,Cash on Delivery,Mobile App,Email Campaign,1,4,No
+ORD00131,CUST0196,27/11/2025,46,Male,Hyderabad,Regular,Beauty,Sunscreen,2,534.24,25,801.36,Net Banking,Mobile App,Email Campaign,6,5,Yes
+ORD00132,CUST0238,25/04/2025,61,Other,Chennai,Regular,Electronics,Smart Watch,4,3156.71,0,12626.84,Cash on Delivery,Mobile App,Social Media,1,5,No
+ORD00133,CUST0009,27/02/2025,33,Female,Mumbai,Regular,Beauty,Moisturizer,1,395.42,20,316.34,UPI,Website,Referral,7,4,No
+ORD00134,CUST0149,22/04/2025,32,Other,Jaipur,Regular,Electronics,Smart Watch,2,3163.19,0,6326.38,Net Banking,Mobile Browser,Email Campaign,1,3,No
+ORD00135,CUST0303,31/07/2025,65,Female,Hyderabad,Silver,Clothing,Formal Shirt,3,1451.91,10,3920.16,UPI,Website,Direct,1,4,No
+ORD00136,CUST0074,05/04/2025,47,Female,Chennai,Regular,Books,Exam Guide,2,544.4,5,1034.36,Cash on Delivery,Mobile Browser,Referral,8,3,No
+ORD00137,CUST0098,19/08/2025,21,Male,Hyderabad,Silver,Clothing,Sneakers,1,2078.41,10,1870.57,Net Banking,Mobile App,Organic Search,2,4,No
+ORD00138,CUST0061,08/01/2025,65,Male,Nashik,Silver,Clothing,Jeans,1,1746.05,5,1658.75,Credit Card,Website,Social Media,4,5,No
+ORD00139,CUST0255,03/07/2025,47,Female,Delhi,Gold,Books,Exam Guide,2,541.06,10,973.91,Debit Card,Mobile App,Email Campaign,6,4,No
+ORD00140,CUST0195,09/01/2025,54,Female,Delhi,Silver,Home & Kitchen,Bedsheet Set,1,1199.11,15,1019.24,Debit Card,Website,Direct,7,1,No
+ORD00141,CUST0269,07/10/2025,20,Female,Pune,Gold,Beauty,Hair Dryer,1,1612.34,0,1612.34,Cash on Delivery,Mobile App,Social Media,9,5,No
+ORD00142,CUST0283,13/11/2025,44,Female,Pune,Silver,Electronics,Smart Watch,1,3236.04,5,3074.24,Debit Card,Mobile Browser,Email Campaign,8,3,No
+ORD00143,CUST0270,19/02/2025,34,Male,Amravati,Gold,Electronics,Power Bank,2,1320.18,0,2640.36,UPI,Website,Direct,4,3,No
+ORD00144,CUST0195,11/02/2025,42,Other,Delhi,Regular,Beauty,Sunscreen,4,474.84,10,1709.42,UPI,Mobile Browser,Social Media,1,2,No
+ORD00145,CUST0291,18/02/2025,48,Male,Pune,Platinum,Electronics,Power Bank,2,1250.26,5,2375.49,Debit Card,Mobile Browser,Referral,1,3,No
+ORD00146,CUST0124,28/10/2025,54,Male,Chennai,Regular,Electronics,Smart Watch,3,3101.4,25,6978.15,Credit Card,Mobile Browser,Organic Search,7,3,No
+ORD00147,CUST0140,24/06/2025,46,Male,Nashik,Regular,Books,Exam Guide,1,547.89,15,465.71,Cash on Delivery,Website,Social Media,7,3,No
+ORD00148,CUST0325,07/02/2025,27,Other,Hyderabad,Regular,Books,Business Book,1,621.66,15,528.41,UPI,Mobile App,Organic Search,3,4,No
+ORD00149,CUST0046,06/04/2025,40,Other,Mumbai,Silver,Home & Kitchen,Bedsheet Set,1,1055.28,0,1055.28,Debit Card,Website,Organic Search,9,1,No
+ORD00150,CUST0087,05/05/2025,26,Male,Amravati,Regular,Home & Kitchen,Bedsheet Set,1,1010.5,20,808.4,Credit Card,Mobile App,Social Media,3,5,No
+ORD00151,CUST0070,09/05/2025,37,Female,Hyderabad,Regular,Beauty,Moisturizer,1,422.74,0,422.74,Net Banking,Website,Email Campaign,8,1,Yes
+ORD00152,CUST0103,01/11/2025,48,Male,Nagpur,Platinum,Beauty,Moisturizer,1,454.09,10,408.68,Debit Card,Website,Direct,6,4,No
+ORD00153,CUST0280,06/07/2025,29,Other,Chennai,Regular,Books,Programming Book,1,673.17,15,572.19,Cash on Delivery,Mobile Browser,Social Media,4,4,No
+ORD00154,CUST0124,29/07/2025,34,Other,Nagpur,Silver,Beauty,Moisturizer,2,384.39,15,653.46,Cash on Delivery,Mobile App,Direct,3,4,No
+ORD00155,CUST0185,21/12/2025,62,Other,Jaipur,Silver,Books,Business Book,1,610.54,20,488.43,UPI,Mobile App,Social Media,1,5,No
+ORD00156,CUST0221,13/12/2025,24,Female,Mumbai,Regular,Home & Kitchen,Water Bottle,2,409.39,25,614.09,Net Banking,Mobile Browser,Referral,6,5,No
+ORD00157,CUST0013,29/10/2025,48,Female,Amravati,Regular,Books,Programming Book,1,690.23,15,586.7,UPI,Mobile App,Social Media,3,4,No
+ORD00158,CUST0035,28/06/2025,37,Female,Mumbai,Regular,Home & Kitchen,Cookware Set,1,2037.82,10,1834.04,Debit Card,Mobile Browser,Organic Search,8,5,No
+ORD00159,CUST0323,07/08/2025,29,Female,Hyderabad,Regular,Clothing,Jeans,1,1634.27,5,1552.56,Net Banking,Mobile App,Direct,4,5,Yes
+ORD00160,CUST0275,27/12/2025,29,Male,Bengaluru,Regular,Books,Business Book,1,633.03,0,633.03,UPI,Website,Direct,2,4,No
+ORD00161,CUST0153,28/06/2025,57,Other,Mumbai,Silver,Books,Exam Guide,1,568.97,10,512.07,Debit Card,Mobile App,Social Media,8,4,No
+ORD00162,CUST0276,03/08/2025,62,Other,Nagpur,Silver,Home & Kitchen,Mixer Grinder,1,2947.16,10,2652.44,Cash on Delivery,Website,Social Media,7,4,No
+ORD00163,CUST0288,05/01/2025,50,Other,Delhi,Regular,Clothing,Formal Shirt,2,1347.15,20,2155.44,Cash on Delivery,Website,Direct,4,5,No
+ORD00164,CUST0087,30/05/2025,47,Other,Delhi,Silver,Beauty,Sunscreen,1,453.39,15,385.38,UPI,Mobile Browser,Organic Search,4,4,No
+ORD00165,CUST0127,14/08/2025,37,Female,Delhi,Regular,Home & Kitchen,Cookware Set,1,2026.34,15,1722.39,UPI,Website,Organic Search,7,2,No
+ORD00166,CUST0106,30/12/2025,21,Other,Bengaluru,Silver,Clothing,Jeans,2,1646.95,5,3129.2,Net Banking,Mobile Browser,Social Media,7,1,No
+ORD00167,CUST0211,14/12/2025,21,Male,Nagpur,Silver,Home & Kitchen,Cookware Set,1,1821.75,20,1457.4,Credit Card,Mobile App,Social Media,3,5,No
+ORD00168,CUST0207,23/10/2025,50,Other,Amravati,Silver,Home & Kitchen,Water Bottle,2,471.95,10,849.51,Debit Card,Website,Direct,7,1,No
+ORD00169,CUST0274,23/08/2025,43,Female,Hyderabad,Gold,Home & Kitchen,Mixer Grinder,3,3041.86,0,9125.58,Cash on Delivery,Website,Email Campaign,6,5,No
+ORD00170,CUST0321,25/06/2025,47,Female,Mumbai,Platinum,Home & Kitchen,Cookware Set,1,1764.59,20,1411.67,Credit Card,Website,Direct,1,2,No
+ORD00171,CUST0185,29/11/2025,34,Female,Bengaluru,Silver,Electronics,Power Bank,1,1261.79,0,1261.79,Credit Card,Mobile App,Direct,5,2,No
+ORD00172,CUST0266,20/04/2025,61,Male,Pune,Regular,Home & Kitchen,Water Bottle,1,414.03,0,414.03,Debit Card,Mobile App,Direct,3,4,No
+ORD00173,CUST0071,22/02/2025,42,Female,Nagpur,Regular,Clothing,Sneakers,1,2165.41,15,1840.6,Net Banking,Mobile App,Referral,6,5,No
+ORD00174,CUST0072,30/07/2025,25,Other,Hyderabad,Regular,Clothing,Sneakers,1,2083.12,15,1770.65,Cash on Delivery,Website,Social Media,8,1,No
+ORD00175,CUST0338,08/11/2025,37,Female,Chennai,Silver,Clothing,Formal Shirt,2,1240.98,10,2233.76,Credit Card,Mobile Browser,Direct,1,5,No
+ORD00176,CUST0185,17/07/2025,38,Female,Hyderabad,Gold,Home & Kitchen,Mixer Grinder,2,3008.97,0,6017.94,Net Banking,Website,Email Campaign,8,1,No
+ORD00177,CUST0021,09/01/2025,21,Male,Chennai,Regular,Books,Programming Book,2,776.99,15,1320.88,Net Banking,Website,Direct,1,3,No
+ORD00178,CUST0080,12/02/2025,52,Male,Hyderabad,Silver,Beauty,Face Wash,2,254.57,0,509.14,UPI,Website,Direct,9,5,No
+ORD00179,CUST0337,10/11/2025,65,Female,Mumbai,Regular,Clothing,T-Shirt,1,717.22,0,717.22,Credit Card,Mobile Browser,Organic Search,5,5,No
+ORD00180,CUST0138,13/05/2025,64,Female,Pune,Regular,Clothing,Sneakers,4,2233.13,15,7592.64,Cash on Delivery,Website,Referral,3,5,No
+ORD00181,CUST0291,22/08/2025,28,Male,Nagpur,Regular,Electronics,Bluetooth Speaker,2,2464.47,0,4928.94,UPI,Mobile Browser,Organic Search,1,4,No
+ORD00182,CUST0019,30/08/2025,53,Other,Hyderabad,Regular,Clothing,T-Shirt,1,708.4,0,708.4,Credit Card,Website,Email Campaign,3,3,No
+ORD00183,CUST0036,27/01/2025,47,Male,Amravati,Regular,Home & Kitchen,Mixer Grinder,1,2593.55,10,2334.2,Net Banking,Website,Organic Search,9,5,No
+ORD00184,CUST0280,05/05/2025,33,Female,Pune,Platinum,Home & Kitchen,Water Bottle,1,482.67,15,410.27,UPI,Mobile App,Referral,8,5,No
+ORD00185,CUST0073,07/06/2025,63,Male,Mumbai,Regular,Home & Kitchen,Mixer Grinder,4,2520.9,10,9075.24,Credit Card,Mobile Browser,Direct,9,1,No
+ORD00186,CUST0223,10/03/2025,60,Female,Nashik,Regular,Home & Kitchen,Bedsheet Set,4,1010.55,0,4042.2,Debit Card,Website,Email Campaign,7,2,No
+ORD00187,CUST0239,27/10/2025,38,Male,Mumbai,Silver,Home & Kitchen,Bedsheet Set,1,1008.07,0,1008.07,Credit Card,Website,Email Campaign,2,3,No
+ORD00188,CUST0168,05/06/2025,27,Female,Nashik,Platinum,Beauty,Moisturizer,3,386.35,15,985.19,Cash on Delivery,Mobile Browser,Organic Search,1,3,No
+ORD00189,CUST0072,20/08/2025,25,Female,Pune,Gold,Home & Kitchen,Cookware Set,2,1782.68,25,2674.02,Credit Card,Mobile App,Social Media,9,3,No
+ORD00190,CUST0034,28/10/2025,30,Other,Delhi,Gold,Beauty,Moisturizer,2,464.63,0,929.26,UPI,Website,Organic Search,2,1,No
+ORD00191,CUST0096,22/07/2025,35,Male,Delhi,Gold,Electronics,Power Bank,1,1323.97,5,1257.77,UPI,Mobile Browser,Referral,7,1,No
+ORD00192,CUST0215,03/09/2025,30,Other,Chennai,Regular,Books,Programming Book,2,706.83,20,1130.93,Net Banking,Mobile App,Direct,5,4,No
+ORD00193,CUST0164,15/09/2025,56,Female,Pune,Gold,Home & Kitchen,Bedsheet Set,1,1107.29,20,885.83,Debit Card,Mobile App,Direct,5,3,No
+ORD00194,CUST0029,21/02/2025,32,Other,Hyderabad,Regular,Books,Exam Guide,2,615.95,25,923.93,Credit Card,Mobile App,Social Media,4,3,No
+ORD00195,CUST0289,15/01/2025,27,Other,Nashik,Gold,Books,Exam Guide,2,579.41,20,927.06,Cash on Delivery,Mobile Browser,Email Campaign,6,5,No
+ORD00196,CUST0315,11/01/2025,30,Female,Bengaluru,Silver,Clothing,Sneakers,1,2007.19,10,1806.47,Debit Card,Mobile App,Organic Search,1,4,No
+ORD00197,CUST0070,07/02/2025,28,Other,Hyderabad,Gold,Clothing,Jeans,2,1737.96,20,2780.74,Cash on Delivery,Mobile Browser,Email Campaign,7,2,No
+ORD00198,CUST0001,07/06/2025,62,Other,Hyderabad,Gold,Clothing,Formal Shirt,1,1338.44,0,1338.44,Net Banking,Mobile App,Social Media,5,3,No
+ORD00199,CUST0122,17/10/2025,40,Male,Nagpur,Silver,Books,Exam Guide,3,612.07,0,1836.21,UPI,Mobile Browser,Email Campaign,8,3,No
+ORD00200,CUST0225,12/05/2025,64,Male,Nagpur,Gold,Beauty,Face Wash,1,238.72,0,238.72,Cash on Delivery,Website,Email Campaign,1,2,No
+ORD00201,CUST0038,30/11/2025,20,Male,Pune,Regular,Books,Business Book,1,603.29,20,482.63,UPI,Mobile App,Email Campaign,4,3,No
+ORD00202,CUST0085,17/02/2025,56,Male,Nagpur,Regular,Clothing,Sneakers,1,2016.3,20,1613.04,Debit Card,Mobile App,Social Media,8,3,No
+ORD00203,CUST0045,21/07/2025,36,Other,Jaipur,Silver,Beauty,Moisturizer,2,405.48,0,810.96,UPI,Mobile App,Social Media,8,2,No
+ORD00204,CUST0279,23/07/2025,42,Female,Bengaluru,Gold,Clothing,Formal Shirt,4,1305.44,0,5221.76,Debit Card,Mobile App,Direct,5,2,No
+ORD00205,CUST0177,16/10/2025,52,Male,Jaipur,Regular,Electronics,Bluetooth Speaker,1,2299.08,15,1954.22,UPI,Website,Referral,2,2,No
+ORD00206,CUST0265,22/07/2025,54,Other,Jaipur,Regular,Beauty,Hair Dryer,1,1427.76,5,1356.37,Cash on Delivery,Mobile App,Social Media,1,4,No
+ORD00207,CUST0133,11/08/2025,38,Other,Mumbai,Regular,Clothing,Jeans,1,1589.03,25,1191.77,Net Banking,Website,Referral,3,5,No
+ORD00208,CUST0076,25/12/2025,54,Other,Jaipur,Gold,Home & Kitchen,Cookware Set,1,2093.37,0,2093.37,UPI,Mobile App,Referral,9,1,No
+ORD00209,CUST0089,16/05/2025,35,Male,Nagpur,Silver,Electronics,Bluetooth Speaker,3,2624.71,20,6299.3,Cash on Delivery,Mobile App,Direct,8,4,No
+ORD00210,CUST0252,10/07/2025,62,Other,Mumbai,Platinum,Home & Kitchen,Water Bottle,1,452.05,5,429.45,Credit Card,Mobile App,Email Campaign,5,4,No
+ORD00211,CUST0192,07/04/2025,21,Other,Nagpur,Regular,Beauty,Moisturizer,1,416.51,10,374.86,Net Banking,Website,Social Media,7,5,No
+ORD00212,CUST0141,30/01/2025,41,Male,Chennai,Regular,Books,Fiction Novel,1,382.39,0,382.39,UPI,Mobile Browser,Organic Search,8,1,No
+ORD00213,CUST0133,31/08/2025,65,Other,Mumbai,Regular,Clothing,Formal Shirt,1,1297.59,25,973.19,Cash on Delivery,Mobile App,Social Media,6,4,No
+ORD00214,CUST0350,18/05/2025,18,Male,Nagpur,Silver,Books,Programming Book,3,729.7,10,1970.19,Net Banking,Mobile App,Social Media,9,1,No
+ORD00215,CUST0347,12/07/2025,51,Other,Hyderabad,Silver,Home & Kitchen,Cookware Set,2,2006.52,5,3812.39,UPI,Mobile Browser,Email Campaign,8,3,No
+ORD00216,CUST0334,22/05/2025,37,Female,Nagpur,Silver,Books,Exam Guide,1,508.08,0,508.08,Credit Card,Mobile App,Referral,5,3,No
+ORD00217,CUST0299,01/06/2025,63,Other,Nashik,Regular,Beauty,Moisturizer,2,444.65,10,800.37,Credit Card,Mobile Browser,Referral,7,4,No
+ORD00218,CUST0133,13/10/2025,64,Other,Nagpur,Platinum,Beauty,Moisturizer,1,456.12,15,387.7,Debit Card,Mobile Browser,Organic Search,2,4,No
+ORD00219,CUST0061,19/06/2025,48,Female,Jaipur,Silver,Clothing,Formal Shirt,1,1419.23,5,1348.27,Net Banking,Mobile App,Direct,5,4,No
+ORD00220,CUST0103,28/01/2025,39,Male,Jaipur,Gold,Clothing,T-Shirt,3,639.58,5,1822.8,Cash on Delivery,Mobile App,Email Campaign,3,3,No
+ORD00221,CUST0087,21/11/2025,54,Female,Delhi,Gold,Clothing,T-Shirt,1,675.24,0,675.24,UPI,Mobile App,Referral,8,3,No
+ORD00222,CUST0165,20/01/2025,51,Female,Pune,Silver,Beauty,Hair Dryer,1,1668.56,5,1585.13,Credit Card,Mobile App,Email Campaign,6,5,No
+ORD00223,CUST0234,03/02/2025,64,Other,Jaipur,Silver,Home & Kitchen,Water Bottle,1,454.83,5,432.09,Cash on Delivery,Mobile Browser,Social Media,5,5,No
+ORD00224,CUST0068,26/07/2025,31,Other,Pune,Silver,Home & Kitchen,Bedsheet Set,1,1035.6,20,828.48,Credit Card,Mobile App,Email Campaign,4,5,No
+ORD00225,CUST0335,25/01/2025,19,Female,Mumbai,Regular,Electronics,Power Bank,3,1147.53,10,3098.33,Cash on Delivery,Mobile App,Referral,1,5,No
+ORD00226,CUST0139,05/01/2025,57,Other,Nagpur,Regular,Home & Kitchen,Bedsheet Set,2,1039.73,10,1871.51,UPI,Mobile Browser,Referral,2,5,No
+ORD00227,CUST0152,13/04/2025,28,Female,Chennai,Silver,Electronics,Bluetooth Speaker,1,2216.11,0,2216.11,Credit Card,Mobile Browser,Direct,9,2,No
+ORD00228,CUST0262,21/10/2025,22,Other,Mumbai,Gold,Home & Kitchen,Water Bottle,1,471.49,20,377.19,Credit Card,Website,Email Campaign,3,5,No
+ORD00229,CUST0060,29/05/2025,24,Female,Pune,Gold,Home & Kitchen,Bedsheet Set,1,1186.79,20,949.43,Credit Card,Website,Email Campaign,6,4,No
+ORD00230,CUST0245,04/04/2025,44,Other,Nagpur,Regular,Beauty,Moisturizer,3,386.59,15,985.8,UPI,Mobile App,Organic Search,7,2,No
+ORD00231,CUST0067,14/07/2025,48,Male,Mumbai,Gold,Beauty,Hair Dryer,2,1573.87,0,3147.74,Cash on Delivery,Mobile App,Organic Search,1,5,No
+ORD00232,CUST0343,23/10/2025,39,Other,Chennai,Silver,Home & Kitchen,Cookware Set,1,2072.96,10,1865.66,Net Banking,Mobile App,Direct,4,5,No
+ORD00233,CUST0081,13/10/2025,50,Male,Delhi,Gold,Clothing,Sneakers,1,2307.33,5,2191.96,UPI,Website,Email Campaign,1,1,No
+ORD00234,CUST0228,26/11/2025,54,Male,Mumbai,Gold,Clothing,Formal Shirt,4,1184.4,0,4737.6,Cash on Delivery,Website,Organic Search,4,2,No
+ORD00235,CUST0288,01/01/2025,31,Other,Delhi,Platinum,Beauty,Face Wash,1,247.68,10,222.91,Debit Card,Mobile App,Social Media,5,5,No
+ORD00236,CUST0114,03/12/2025,18,Male,Bengaluru,Gold,Beauty,Moisturizer,1,435.27,10,391.74,Debit Card,Mobile Browser,Referral,8,3,No
+ORD00237,CUST0202,29/07/2025,31,Male,Nashik,Silver,Home & Kitchen,Mixer Grinder,1,2621.12,0,2621.12,UPI,Website,Organic Search,4,3,No
+ORD00238,CUST0284,16/09/2025,45,Other,Delhi,Platinum,Books,Fiction Novel,2,349.69,10,629.44,Credit Card,Mobile Browser,Referral,8,1,No
+ORD00239,CUST0128,14/06/2025,35,Male,Bengaluru,Platinum,Clothing,Jeans,1,1671.45,10,1504.31,Cash on Delivery,Mobile App,Social Media,7,4,No
+ORD00240,CUST0149,11/10/2025,61,Male,Nagpur,Platinum,Beauty,Moisturizer,2,428.62,5,814.38,Credit Card,Mobile Browser,Referral,4,3,No
+ORD00241,CUST0007,08/12/2025,51,Female,Pune,Regular,Home & Kitchen,Mixer Grinder,2,2866.36,10,5159.45,UPI,Mobile Browser,Organic Search,9,3,No
+ORD00242,CUST0152,09/05/2025,31,Other,Pune,Regular,Clothing,Formal Shirt,2,1216.03,5,2310.46,Cash on Delivery,Mobile App,Referral,1,5,No
+ORD00243,CUST0199,23/12/2025,44,Other,Bengaluru,Platinum,Books,Programming Book,2,716.44,0,1432.88,UPI,Mobile App,Email Campaign,1,5,No
+ORD00244,CUST0100,28/11/2025,36,Male,Nagpur,Platinum,Clothing,Sneakers,2,2421.16,15,4115.97,UPI,Mobile App,Social Media,9,3,No
+ORD00245,CUST0239,08/03/2025,63,Female,Pune,Regular,Books,Fiction Novel,1,348,10,313.2,Debit Card,Mobile Browser,Organic Search,5,1,No
+ORD00246,CUST0267,29/12/2025,22,Other,Nagpur,Regular,Books,Exam Guide,1,564.29,5,536.08,Net Banking,Website,Organic Search,4,5,No
+ORD00247,CUST0333,31/05/2025,18,Female,Bengaluru,Regular,Home & Kitchen,Water Bottle,3,470.67,5,1341.41,Net Banking,Mobile Browser,Social Media,9,4,No
+ORD00248,CUST0265,12/05/2025,41,Other,Chennai,Regular,Electronics,Bluetooth Speaker,1,2580.4,0,2580.4,UPI,Website,Social Media,5,1,No
+ORD00249,CUST0323,03/10/2025,31,Other,Hyderabad,Gold,Home & Kitchen,Mixer Grinder,3,2623.12,25,5902.02,Credit Card,Mobile Browser,Direct,2,3,No
+ORD00250,CUST0295,07/02/2025,32,Male,Hyderabad,Regular,Electronics,Smart Watch,1,3384.68,0,3384.68,Cash on Delivery,Website,Email Campaign,5,4,No
+ORD00251,CUST0038,13/11/2025,40,Other,Mumbai,Regular,Electronics,Power Bank,2,1221.2,10,2198.16,Debit Card,Mobile Browser,Organic Search,1,5,No
+ORD00252,CUST0280,22/03/2025,36,Other,Nagpur,Regular,Home & Kitchen,Bedsheet Set,1,1188.95,0,1188.95,Debit Card,Mobile App,Referral,3,5,No
+ORD00253,CUST0177,03/10/2025,31,Male,Chennai,Regular,Books,Programming Book,1,630.77,10,567.69,Credit Card,Mobile App,Referral,2,4,No
+ORD00254,CUST0149,28/01/2025,60,Female,Amravati,Regular,Home & Kitchen,Water Bottle,1,471.43,10,424.29,Net Banking,Website,Email Campaign,9,4,No
+ORD00255,CUST0169,05/02/2025,57,Other,Amravati,Silver,Home & Kitchen,Water Bottle,2,428.22,5,813.62,Credit Card,Mobile Browser,Referral,6,4,No
+ORD00256,CUST0170,24/04/2025,48,Male,Delhi,Regular,Home & Kitchen,Cookware Set,4,1780.49,5,6765.86,Debit Card,Website,Referral,7,3,No
+ORD00257,CUST0321,13/03/2025,22,Other,Mumbai,Gold,Electronics,Smart Watch,2,2937.71,5,5581.65,Net Banking,Mobile Browser,Organic Search,4,3,No
+ORD00258,CUST0188,14/05/2025,43,Female,Jaipur,Gold,Books,Business Book,2,568.08,0,1136.16,Debit Card,Mobile App,Direct,9,4,No
+ORD00259,CUST0290,11/11/2025,60,Female,Delhi,Platinum,Books,Fiction Novel,1,353.67,10,318.3,UPI,Mobile App,Direct,9,3,No
+ORD00260,CUST0233,23/09/2025,20,Female,Bengaluru,Regular,Clothing,T-Shirt,1,618.46,10,556.61,Net Banking,Mobile Browser,Email Campaign,6,4,No
+ORD00261,CUST0181,09/02/2025,40,Male,Delhi,Gold,Home & Kitchen,Water Bottle,1,442.47,10,398.22,UPI,Mobile Browser,Social Media,7,2,No
+ORD00262,CUST0061,18/03/2025,60,Female,Hyderabad,Gold,Beauty,Sunscreen,1,506.6,5,481.27,UPI,Website,Direct,6,4,No
+ORD00263,CUST0263,05/05/2025,20,Other,Nagpur,Regular,Beauty,Sunscreen,1,521.2,5,495.14,Debit Card,Mobile App,Referral,3,3,No
+ORD00264,CUST0308,13/02/2025,27,Other,Nagpur,Silver,Beauty,Face Wash,3,265.04,15,675.85,Net Banking,Website,Social Media,8,2,No
+ORD00265,CUST0259,09/03/2025,61,Male,Nagpur,Silver,Home & Kitchen,Bedsheet Set,1,1006.66,5,956.33,Credit Card,Website,Referral,4,4,No
+ORD00266,CUST0277,17/02/2025,18,Other,Hyderabad,Silver,Books,Fiction Novel,3,355.92,15,907.6,Debit Card,Mobile App,Referral,3,5,No
+ORD00267,CUST0131,29/06/2025,48,Female,Mumbai,Regular,Beauty,Sunscreen,3,503.03,15,1282.73,Net Banking,Website,Email Campaign,2,4,No
+ORD00268,CUST0162,02/03/2025,44,Male,Mumbai,Regular,Clothing,T-Shirt,2,697.89,10,1256.2,Net Banking,Website,Email Campaign,7,5,No
+ORD00269,CUST0092,23/07/2025,41,Other,Chennai,Silver,Books,Business Book,1,620.77,25,465.58,Debit Card,Mobile Browser,Email Campaign,7,4,No
+ORD00270,CUST0261,17/08/2025,43,Male,Chennai,Silver,Beauty,Sunscreen,3,522.52,15,1332.43,UPI,Mobile App,Direct,3,2,No
+ORD00271,CUST0312,15/02/2025,20,Other,Hyderabad,Platinum,Electronics,Wireless Earbuds,2,1806.78,10,3252.2,Cash on Delivery,Mobile Browser,Referral,4,4,No
+ORD00272,CUST0262,13/08/2025,51,Other,Nashik,Silver,Home & Kitchen,Mixer Grinder,3,3025.26,10,8168.2,UPI,Website,Social Media,9,3,No
+ORD00273,CUST0036,09/12/2025,23,Other,Amravati,Silver,Electronics,Smart Watch,1,3074.26,5,2920.55,Net Banking,Mobile Browser,Email Campaign,4,4,No
+ORD00274,CUST0260,26/07/2025,24,Other,Mumbai,Silver,Home & Kitchen,Cookware Set,1,2112.56,10,1901.3,Debit Card,Mobile App,Referral,5,3,No
+ORD00275,CUST0015,05/05/2025,48,Female,Amravati,Regular,Home & Kitchen,Cookware Set,2,2113.81,10,3804.86,Credit Card,Mobile Browser,Social Media,8,5,No
+ORD00276,CUST0176,15/05/2025,22,Other,Nagpur,Regular,Home & Kitchen,Bedsheet Set,4,1114.99,0,4459.96,Debit Card,Mobile App,Referral,2,4,No
+ORD00277,CUST0136,13/09/2025,31,Female,Nashik,Gold,Home & Kitchen,Water Bottle,3,472.63,20,1134.31,Net Banking,Website,Social Media,4,5,No
+ORD00278,CUST0191,11/11/2025,57,Male,Delhi,Gold,Electronics,Wireless Earbuds,3,1887.62,10,5096.57,Net Banking,Website,Direct,9,5,No
+ORD00279,CUST0202,27/09/2025,61,Female,Delhi,Platinum,Clothing,Formal Shirt,1,1384.55,0,1384.55,Net Banking,Website,Email Campaign,8,2,No
+ORD00280,CUST0135,05/07/2025,33,Male,Delhi,Platinum,Electronics,Wireless Earbuds,2,1770.25,0,3540.5,Debit Card,Website,Social Media,5,3,No
+ORD00281,CUST0295,25/07/2025,61,Female,Mumbai,Silver,Beauty,Hair Dryer,1,1581.24,5,1502.18,Credit Card,Mobile Browser,Direct,3,4,No
+ORD00282,CUST0323,05/01/2025,51,Other,Bengaluru,Gold,Beauty,Sunscreen,1,555.51,0,555.51,Debit Card,Website,Referral,8,3,No
+ORD00283,CUST0172,11/05/2025,34,Male,Bengaluru,Silver,Books,Fiction Novel,1,368.17,0,368.17,Debit Card,Website,Organic Search,2,4,No
+ORD00284,CUST0182,23/10/2025,38,Other,Chennai,Silver,Beauty,Face Wash,1,262.38,10,236.14,Cash on Delivery,Mobile App,Direct,9,3,No
+ORD00285,CUST0314,24/11/2025,54,Male,Mumbai,Regular,Books,Exam Guide,1,610.75,20,488.6,Debit Card,Mobile App,Email Campaign,6,4,No
+ORD00286,CUST0267,16/08/2025,46,Male,Nagpur,Regular,Home & Kitchen,Cookware Set,2,1963.05,5,3729.79,UPI,Mobile App,Social Media,6,5,No
+ORD00287,CUST0269,31/08/2025,23,Female,Amravati,Silver,Home & Kitchen,Mixer Grinder,1,2764.58,0,2764.58,UPI,Mobile Browser,Direct,1,5,No
+ORD00288,CUST0340,09/03/2025,40,Male,Delhi,Regular,Home & Kitchen,Water Bottle,1,433.13,10,389.82,Net Banking,Website,Referral,3,1,No
+ORD00289,CUST0159,02/11/2025,40,Male,Chennai,Regular,Beauty,Sunscreen,4,526.74,0,2106.96,UPI,Website,Email Campaign,7,4,No
+ORD00290,CUST0252,11/03/2025,48,Male,Pune,Gold,Home & Kitchen,Bedsheet Set,1,1063.46,0,1063.46,Debit Card,Mobile Browser,Social Media,8,4,No
+ORD00291,CUST0217,08/05/2025,58,Female,Chennai,Gold,Electronics,Bluetooth Speaker,1,2625.78,5,2494.49,Net Banking,Mobile Browser,Email Campaign,7,1,No
+ORD00292,CUST0252,29/05/2025,30,Male,Pune,Regular,Home & Kitchen,Cookware Set,1,2066.76,0,2066.76,Net Banking,Mobile App,Social Media,8,3,No
+ORD00293,CUST0176,30/04/2025,44,Male,Delhi,Platinum,Electronics,Bluetooth Speaker,1,2537.62,15,2156.98,Cash on Delivery,Mobile Browser,Organic Search,1,4,No
+ORD00294,CUST0129,20/07/2025,42,Female,Mumbai,Platinum,Home & Kitchen,Mixer Grinder,2,3106.21,0,6212.42,Credit Card,Website,Direct,8,3,No
+ORD00295,CUST0166,07/12/2025,28,Other,Pune,Gold,Clothing,T-Shirt,1,690.15,0,690.15,Net Banking,Mobile Browser,Organic Search,8,4,Yes
+ORD00296,CUST0223,08/12/2025,38,Female,Nagpur,Gold,Home & Kitchen,Bedsheet Set,2,1038.09,20,1660.94,Net Banking,Mobile App,Direct,2,3,No
+ORD00297,CUST0128,19/12/2025,28,Male,Mumbai,Silver,Clothing,T-Shirt,4,668.09,10,2405.12,Debit Card,Mobile Browser,Organic Search,6,5,No
+ORD00298,CUST0331,06/03/2025,40,Male,Nashik,Regular,Electronics,Bluetooth Speaker,2,2530.3,15,4301.51,Cash on Delivery,Website,Social Media,6,5,No
+ORD00299,CUST0166,23/12/2025,64,Male,Amravati,Gold,Home & Kitchen,Mixer Grinder,1,2789.5,5,2650.03,Net Banking,Mobile Browser,Social Media,3,4,No
+ORD00300,CUST0318,21/08/2025,41,Other,Nashik,Regular,Electronics,Smart Watch,1,3456.87,10,3111.18,UPI,Mobile Browser,Referral,9,1,No
+ORD00301,CUST0338,10/11/2025,22,Female,Nagpur,Regular,Beauty,Sunscreen,1,504.73,10,454.26,UPI,Mobile App,Organic Search,7,3,No
+ORD00302,CUST0114,03/12/2025,56,Other,Mumbai,Regular,Beauty,Sunscreen,1,512.81,15,435.89,Credit Card,Mobile Browser,Direct,5,2,No
+ORD00303,CUST0137,01/08/2025,51,Female,Mumbai,Gold,Electronics,Power Bank,2,1096.02,10,1972.84,UPI,Mobile App,Referral,1,5,No
+ORD00304,CUST0286,27/09/2025,44,Other,Mumbai,Gold,Electronics,Wireless Earbuds,2,1830.54,0,3661.08,Net Banking,Website,Direct,3,4,No
+ORD00305,CUST0162,22/06/2025,53,Male,Bengaluru,Regular,Beauty,Face Wash,1,234.92,5,223.17,Cash on Delivery,Mobile Browser,Email Campaign,9,2,No
+ORD00306,CUST0018,11/05/2025,36,Other,Pune,Silver,Books,Programming Book,1,662.94,15,563.5,Debit Card,Mobile App,Email Campaign,8,3,No
+ORD00307,CUST0293,20/12/2025,27,Female,Pune,Regular,Clothing,Jeans,3,1447.64,15,3691.48,Credit Card,Mobile App,Email Campaign,9,4,No
+ORD00308,CUST0167,24/07/2025,48,Female,Delhi,Gold,Home & Kitchen,Water Bottle,1,485.3,0,485.3,Net Banking,Mobile App,Referral,4,5,No
+ORD00309,CUST0223,29/01/2025,44,Female,Nashik,Gold,Home & Kitchen,Mixer Grinder,2,2874.99,0,5749.98,Net Banking,Mobile App,Direct,6,4,No
+ORD00310,CUST0345,17/06/2025,64,Male,Delhi,Gold,Electronics,Bluetooth Speaker,1,2328.6,10,2095.74,Net Banking,Mobile Browser,Organic Search,4,3,No
+ORD00311,CUST0135,12/02/2025,23,Male,Chennai,Regular,Clothing,Sneakers,1,2170.85,0,2170.85,Credit Card,Mobile App,Direct,1,4,No
+ORD00312,CUST0166,12/11/2025,61,Other,Mumbai,Regular,Books,Programming Book,1,730.45,0,730.45,Cash on Delivery,Website,Email Campaign,9,2,Yes
+ORD00313,CUST0227,06/06/2025,57,Female,Delhi,Regular,Home & Kitchen,Water Bottle,1,463.79,0,463.79,Credit Card,Mobile App,Email Campaign,6,4,No
+ORD00314,CUST0057,17/03/2025,37,Male,Delhi,Regular,Clothing,T-Shirt,1,592.8,20,474.24,Credit Card,Mobile Browser,Referral,5,1,No
+ORD00315,CUST0343,15/11/2025,19,Male,Jaipur,Gold,Clothing,Jeans,1,1704.13,10,1533.72,Net Banking,Mobile App,Email Campaign,3,5,No
+ORD00316,CUST0339,28/01/2025,35,Other,Bengaluru,Gold,Clothing,T-Shirt,1,697.85,10,628.07,UPI,Website,Direct,1,2,No
+ORD00317,CUST0288,06/09/2025,63,Female,Pune,Regular,Clothing,Sneakers,1,2323.49,20,1858.79,Net Banking,Website,Email Campaign,9,2,No
+ORD00318,CUST0257,01/07/2025,35,Female,Amravati,Gold,Beauty,Hair Dryer,2,1356.06,10,2440.91,UPI,Mobile Browser,Email Campaign,4,5,No
+ORD00319,CUST0294,15/07/2025,27,Male,Amravati,Gold,Clothing,Jeans,1,1578.28,0,1578.28,Debit Card,Website,Referral,4,4,No
+ORD00320,CUST0269,14/04/2025,26,Male,Nagpur,Silver,Clothing,Jeans,2,1644.52,10,2960.14,Net Banking,Mobile App,Email Campaign,5,5,No
+ORD00321,CUST0327,16/01/2025,65,Male,Nagpur,Gold,Electronics,Wireless Earbuds,1,1952.45,0,1952.45,UPI,Mobile App,Social Media,7,3,No
+ORD00322,CUST0245,29/04/2025,26,Other,Jaipur,Regular,Electronics,Bluetooth Speaker,2,2483.33,10,4469.99,Debit Card,Mobile App,Direct,6,2,No
+ORD00323,CUST0104,08/01/2025,31,Female,Nagpur,Platinum,Beauty,Hair Dryer,1,1413.78,0,1413.78,Cash on Delivery,Mobile Browser,Direct,7,3,No
+ORD00324,CUST0293,08/11/2025,56,Other,Chennai,Silver,Home & Kitchen,Bedsheet Set,3,1093.47,15,2788.35,UPI,Mobile Browser,Organic Search,7,3,No
+ORD00325,CUST0265,23/09/2025,58,Female,Nashik,Regular,Beauty,Hair Dryer,2,1364,25,2046,Cash on Delivery,Website,Email Campaign,1,4,No
+ORD00326,CUST0257,22/09/2025,25,Female,Jaipur,Platinum,Beauty,Sunscreen,1,517.44,0,517.44,Net Banking,Mobile App,Direct,8,5,No
+ORD00327,CUST0084,31/12/2025,63,Other,Mumbai,Regular,Beauty,Moisturizer,1,394.53,10,355.08,Cash on Delivery,Mobile Browser,Email Campaign,8,3,No
+ORD00328,CUST0290,23/03/2025,60,Female,Nagpur,Gold,Electronics,Power Bank,2,1337.45,10,2407.41,Credit Card,Mobile Browser,Organic Search,7,2,No
+ORD00329,CUST0002,17/11/2025,57,Male,Pune,Regular,Beauty,Moisturizer,1,449.02,5,426.57,Cash on Delivery,Mobile Browser,Organic Search,3,5,No
+ORD00330,CUST0281,29/07/2025,35,Other,Chennai,Gold,Books,Business Book,1,617.73,10,555.96,Credit Card,Mobile App,Social Media,1,3,No
+ORD00331,CUST0045,08/12/2025,21,Female,Hyderabad,Platinum,Clothing,T-Shirt,2,590.25,20,944.4,Credit Card,Mobile Browser,Email Campaign,5,4,No
+ORD00332,CUST0195,19/01/2025,22,Male,Chennai,Regular,Books,Programming Book,4,745.4,5,2832.52,Cash on Delivery,Mobile App,Organic Search,5,4,No
+ORD00333,CUST0310,10/11/2025,63,Male,Hyderabad,Silver,Home & Kitchen,Cookware Set,1,1929.3,10,1736.37,Debit Card,Website,Referral,9,5,No
+ORD00334,CUST0120,20/11/2025,63,Male,Nashik,Regular,Books,Exam Guide,3,569.33,10,1537.19,UPI,Website,Organic Search,3,5,No
+ORD00335,CUST0131,23/11/2025,22,Male,Amravati,Silver,Clothing,Sneakers,1,2141.56,10,1927.4,Debit Card,Mobile App,Organic Search,4,5,No
+ORD00336,CUST0246,31/03/2025,48,Female,Nagpur,Silver,Home & Kitchen,Cookware Set,1,1947.81,25,1460.86,Cash on Delivery,Mobile Browser,Email Campaign,6,5,No
+ORD00337,CUST0010,17/10/2025,31,Other,Bengaluru,Gold,Beauty,Hair Dryer,3,1368.49,10,3694.92,Debit Card,Mobile App,Social Media,6,4,No
+ORD00338,CUST0162,26/03/2025,63,Female,Amravati,Regular,Home & Kitchen,Mixer Grinder,1,2751.15,10,2476.04,Cash on Delivery,Mobile App,Email Campaign,7,2,No
+ORD00339,CUST0013,20/01/2025,48,Other,Nagpur,Regular,Beauty,Moisturizer,1,405.93,0,405.93,Cash on Delivery,Mobile Browser,Referral,2,4,No
+ORD00340,CUST0019,22/09/2025,47,Male,Chennai,Regular,Home & Kitchen,Cookware Set,1,2074.41,15,1763.25,Debit Card,Mobile App,Referral,3,3,No
+ORD00341,CUST0160,04/12/2025,58,Female,Bengaluru,Regular,Electronics,Bluetooth Speaker,1,2184.36,10,1965.92,Debit Card,Website,Referral,1,4,No
+ORD00342,CUST0282,28/02/2025,38,Male,Nagpur,Platinum,Home & Kitchen,Bedsheet Set,2,1055.98,0,2111.96,Debit Card,Mobile Browser,Social Media,9,2,No
+ORD00343,CUST0028,26/01/2025,23,Male,Hyderabad,Regular,Clothing,T-Shirt,1,712.59,10,641.33,Net Banking,Mobile Browser,Direct,8,2,No
+ORD00344,CUST0239,10/12/2025,54,Female,Mumbai,Gold,Books,Exam Guide,1,593.91,15,504.82,Cash on Delivery,Mobile App,Direct,2,5,No
+ORD00345,CUST0341,12/11/2025,39,Male,Delhi,Silver,Home & Kitchen,Bedsheet Set,1,1219.28,0,1219.28,UPI,Website,Organic Search,6,4,No
+ORD00346,CUST0055,06/11/2025,38,Other,Mumbai,Gold,Home & Kitchen,Bedsheet Set,1,1031.33,15,876.63,Net Banking,Website,Direct,9,2,No
+ORD00347,CUST0303,04/09/2025,45,Male,Jaipur,Gold,Books,Business Book,1,572.17,0,572.17,Net Banking,Mobile Browser,Social Media,6,3,No
+ORD00348,CUST0091,28/02/2025,37,Male,Mumbai,Silver,Clothing,T-Shirt,2,686.8,15,1167.56,Net Banking,Website,Email Campaign,8,2,No
+ORD00349,CUST0232,22/11/2025,52,Male,Hyderabad,Silver,Beauty,Face Wash,1,269.94,20,215.95,Cash on Delivery,Mobile App,Social Media,3,5,No
+ORD00350,CUST0299,11/08/2025,18,Other,Chennai,Regular,Home & Kitchen,Cookware Set,1,2091.72,5,1987.13,Credit Card,Website,Organic Search,6,5,No
+ORD00351,CUST0303,26/02/2025,43,Other,Bengaluru,Silver,Home & Kitchen,Mixer Grinder,1,2864.98,25,2148.74,Cash on Delivery,Website,Direct,1,3,No
+ORD00352,CUST0079,16/07/2025,36,Other,Nagpur,Regular,Books,Programming Book,2,703.13,0,1406.26,UPI,Mobile Browser,Organic Search,6,5,No
+ORD00353,CUST0310,12/03/2025,45,Other,Nagpur,Regular,Clothing,Sneakers,2,2451.89,0,4903.78,Cash on Delivery,Mobile Browser,Direct,7,5,No
+ORD00354,CUST0138,13/09/2025,44,Other,Jaipur,Regular,Beauty,Moisturizer,1,417.25,0,417.25,UPI,Mobile Browser,Direct,4,5,No
+ORD00355,CUST0041,27/09/2025,51,Other,Mumbai,Regular,Home & Kitchen,Mixer Grinder,1,3112.43,0,3112.43,UPI,Mobile Browser,Referral,5,4,Yes
+ORD00356,CUST0170,06/01/2025,44,Male,Amravati,Regular,Books,Exam Guide,2,604.33,10,1087.79,UPI,Mobile Browser,Referral,9,5,No
+ORD00357,CUST0320,27/01/2025,19,Male,Delhi,Regular,Home & Kitchen,Cookware Set,1,1907.78,0,1907.78,Net Banking,Mobile App,Email Campaign,5,5,No
+ORD00358,CUST0190,27/02/2025,29,Male,Nashik,Silver,Home & Kitchen,Water Bottle,2,432.25,5,821.27,Net Banking,Mobile App,Email Campaign,3,5,No
+ORD00359,CUST0327,31/07/2025,28,Female,Jaipur,Gold,Electronics,Smart Watch,1,3458.49,15,2939.72,Debit Card,Mobile App,Email Campaign,4,5,No
+ORD00360,CUST0007,30/09/2025,36,Male,Hyderabad,Silver,Electronics,Wireless Earbuds,1,1777.9,5,1689.01,Net Banking,Mobile Browser,Organic Search,7,2,No
+ORD00361,CUST0131,20/05/2025,59,Other,Hyderabad,Regular,Electronics,Bluetooth Speaker,4,2387.98,20,7641.54,Credit Card,Mobile Browser,Referral,5,5,No
+ORD00362,CUST0051,06/01/2025,51,Female,Delhi,Regular,Clothing,Formal Shirt,2,1454.06,5,2762.71,Debit Card,Website,Social Media,2,1,No
+ORD00363,CUST0062,22/04/2025,23,Other,Nagpur,Regular,Electronics,Wireless Earbuds,2,1642.53,10,2956.55,Net Banking,Mobile App,Organic Search,2,5,Yes
+ORD00364,CUST0342,21/08/2025,38,Male,Nagpur,Gold,Clothing,Formal Shirt,1,1358.9,0,1358.9,Debit Card,Mobile App,Direct,5,5,No
+ORD00365,CUST0092,02/04/2025,59,Male,Mumbai,Regular,Beauty,Moisturizer,4,401.86,15,1366.32,Cash on Delivery,Mobile App,Referral,8,2,No
+ORD00366,CUST0335,20/10/2025,58,Female,Pune,Silver,Electronics,Power Bank,2,1107.27,0,2214.54,Debit Card,Mobile App,Email Campaign,8,1,No
+ORD00367,CUST0002,12/08/2025,42,Other,Delhi,Regular,Beauty,Face Wash,1,276.7,10,249.03,Net Banking,Website,Email Campaign,2,4,No
+ORD00368,CUST0236,07/07/2025,36,Other,Nashik,Regular,Home & Kitchen,Bedsheet Set,1,1231.28,10,1108.15,UPI,Website,Social Media,6,2,No
+ORD00369,CUST0013,13/02/2025,64,Other,Nashik,Silver,Home & Kitchen,Bedsheet Set,3,1142.61,5,3256.44,UPI,Mobile Browser,Email Campaign,8,1,No
+ORD00370,CUST0109,22/06/2025,59,Other,Chennai,Regular,Beauty,Hair Dryer,4,1355.42,5,5150.6,Net Banking,Mobile App,Referral,1,4,No
+ORD00371,CUST0333,30/08/2025,26,Female,Nagpur,Silver,Clothing,T-Shirt,1,605.25,10,544.73,Debit Card,Mobile App,Direct,1,3,No
+ORD00372,CUST0104,28/02/2025,45,Male,Hyderabad,Regular,Books,Programming Book,2,639.85,15,1087.75,Net Banking,Mobile Browser,Social Media,4,2,No
+ORD00373,CUST0225,03/03/2025,33,Other,Pune,Regular,Home & Kitchen,Water Bottle,2,463.72,5,881.07,Net Banking,Website,Social Media,7,1,No
+ORD00374,CUST0244,28/12/2025,62,Female,Nashik,Regular,Electronics,Power Bank,1,1081.91,20,865.53,Debit Card,Mobile Browser,Direct,5,4,No
+ORD00375,CUST0155,03/04/2025,40,Male,Pune,Silver,Beauty,Sunscreen,3,517.16,0,1551.48,Credit Card,Mobile App,Referral,2,4,No
+ORD00376,CUST0100,26/08/2025,25,Female,Delhi,Silver,Electronics,Bluetooth Speaker,3,2681.02,10,7238.75,Credit Card,Mobile Browser,Organic Search,4,3,No
+ORD00377,CUST0091,21/08/2025,28,Female,Delhi,Silver,Electronics,Bluetooth Speaker,1,2389.51,5,2270.03,UPI,Mobile App,Direct,1,5,No
+ORD00378,CUST0122,28/04/2025,65,Male,Nashik,Regular,Books,Exam Guide,1,585.4,20,468.32,Credit Card,Mobile App,Direct,6,3,No
+ORD00379,CUST0100,09/11/2025,58,Male,Amravati,Regular,Books,Business Book,1,597.53,0,597.53,Credit Card,Mobile App,Referral,7,4,No
+ORD00380,CUST0310,29/03/2025,28,Other,Jaipur,Gold,Electronics,Bluetooth Speaker,1,2609.67,10,2348.7,Net Banking,Mobile Browser,Social Media,4,5,No
+ORD00381,CUST0127,30/10/2025,33,Male,Hyderabad,Silver,Electronics,Power Bank,3,1209.15,25,2720.59,Net Banking,Mobile App,Referral,8,3,No
+ORD00382,CUST0051,16/09/2025,46,Male,Nashik,Regular,Electronics,Power Bank,4,1090.58,10,3926.09,UPI,Mobile Browser,Direct,9,4,No
+ORD00383,CUST0236,09/01/2025,54,Other,Jaipur,Regular,Clothing,Jeans,1,1524.15,25,1143.11,Cash on Delivery,Website,Social Media,5,3,No
+ORD00384,CUST0171,21/11/2025,51,Female,Amravati,Regular,Beauty,Sunscreen,2,490.75,10,883.35,Debit Card,Mobile Browser,Referral,2,4,No
+ORD00385,CUST0057,29/01/2025,42,Male,Delhi,Silver,Books,Programming Book,2,642.47,20,1027.95,Debit Card,Website,Social Media,6,5,No
+ORD00386,CUST0298,21/06/2025,62,Female,Nashik,Regular,Books,Fiction Novel,1,374.57,0,374.57,Debit Card,Mobile Browser,Direct,2,4,No
+ORD00387,CUST0273,27/09/2025,36,Male,Jaipur,Regular,Home & Kitchen,Mixer Grinder,1,2732.66,10,2459.39,UPI,Mobile App,Direct,8,5,No
+ORD00388,CUST0076,09/02/2025,49,Female,Nashik,Silver,Electronics,Wireless Earbuds,1,1690.81,25,1268.11,UPI,Website,Direct,5,3,No
+ORD00389,CUST0119,11/01/2025,51,Other,Bengaluru,Regular,Books,Programming Book,1,694.7,15,590.5,Debit Card,Mobile Browser,Email Campaign,2,1,No
+ORD00390,CUST0191,06/06/2025,36,Female,Nagpur,Regular,Beauty,Hair Dryer,1,1537.19,20,1229.75,Cash on Delivery,Mobile App,Referral,5,3,No
+ORD00391,CUST0022,08/12/2025,38,Other,Nagpur,Regular,Clothing,Formal Shirt,1,1220.15,15,1037.13,Debit Card,Mobile App,Social Media,3,3,No
+ORD00392,CUST0063,18/08/2025,19,Male,Delhi,Gold,Books,Fiction Novel,2,390.31,0,780.62,Cash on Delivery,Website,Social Media,3,4,No
+ORD00393,CUST0021,21/10/2025,26,Other,Chennai,Regular,Electronics,Bluetooth Speaker,2,2316.05,20,3705.68,UPI,Website,Referral,8,2,No
+ORD00394,CUST0143,10/04/2025,30,Female,Mumbai,Silver,Clothing,Sneakers,1,2137.96,10,1924.16,Cash on Delivery,Mobile Browser,Organic Search,4,5,No
+ORD00395,CUST0219,29/01/2025,41,Male,Bengaluru,Regular,Books,Business Book,1,581.94,10,523.75,Debit Card,Website,Email Campaign,6,4,No
+ORD00396,CUST0218,01/08/2025,64,Male,Nagpur,Gold,Beauty,Face Wash,1,273.83,15,232.76,Net Banking,Mobile App,Social Media,5,3,No
+ORD00397,CUST0213,03/02/2025,29,Other,Delhi,Silver,Clothing,Formal Shirt,1,1418.11,25,1063.58,Credit Card,Mobile App,Social Media,7,2,Yes
+ORD00398,CUST0079,27/10/2025,34,Male,Delhi,Regular,Beauty,Moisturizer,1,381.9,15,324.61,Debit Card,Website,Social Media,9,1,No
+ORD00399,CUST0290,04/02/2025,45,Male,Delhi,Platinum,Beauty,Sunscreen,1,534.12,10,480.71,UPI,Website,Referral,6,4,No
+ORD00400,CUST0028,13/06/2025,35,Male,Hyderabad,Silver,Books,Fiction Novel,2,327.54,0,655.08,Debit Card,Mobile App,Email Campaign,3,4,No
+ORD00401,CUST0162,18/02/2025,61,Male,Amravati,Silver,Home & Kitchen,Mixer Grinder,1,2992.13,0,2992.13,Debit Card,Mobile App,Referral,3,4,No
+ORD00402,CUST0053,10/07/2025,31,Female,Chennai,Regular,Books,Exam Guide,2,496.56,10,893.81,Credit Card,Mobile Browser,Referral,7,4,No
+ORD00403,CUST0072,09/03/2025,46,Other,Chennai,Gold,Books,Fiction Novel,1,385.53,0,385.53,Debit Card,Mobile App,Email Campaign,8,4,No
+ORD00404,CUST0041,27/04/2025,45,Other,Mumbai,Regular,Electronics,Wireless Earbuds,1,1959.3,0,1959.3,Cash on Delivery,Website,Organic Search,4,3,No
+ORD00405,CUST0155,29/08/2025,60,Female,Mumbai,Gold,Clothing,T-Shirt,1,679.35,10,611.42,Net Banking,Mobile App,Referral,5,2,No
+ORD00406,CUST0257,23/05/2025,64,Other,Nashik,Silver,Clothing,Jeans,2,1450.3,0,2900.6,UPI,Mobile App,Referral,6,4,Yes
+ORD00407,CUST0259,03/10/2025,63,Male,Bengaluru,Silver,Electronics,Smart Watch,2,3558.84,0,7117.68,Credit Card,Website,Organic Search,2,5,No
+ORD00408,CUST0057,28/07/2025,51,Female,Delhi,Gold,Clothing,Formal Shirt,4,1291.29,10,4648.64,Debit Card,Mobile Browser,Organic Search,6,3,No
+ORD00409,CUST0097,09/06/2025,22,Male,Bengaluru,Regular,Electronics,Bluetooth Speaker,1,2363.16,10,2126.84,Cash on Delivery,Mobile Browser,Organic Search,8,2,No
+ORD00410,CUST0087,22/07/2025,22,Male,Nashik,Regular,Beauty,Hair Dryer,1,1573.25,0,1573.25,Net Banking,Website,Organic Search,2,5,No
+ORD00411,CUST0208,25/10/2025,49,Other,Amravati,Regular,Clothing,Sneakers,2,2114.8,15,3595.16,Cash on Delivery,Mobile App,Organic Search,7,4,No
+ORD00412,CUST0014,20/02/2025,29,Male,Jaipur,Silver,Home & Kitchen,Bedsheet Set,1,1142.07,0,1142.07,Credit Card,Website,Referral,2,4,No
+ORD00413,CUST0255,10/09/2025,49,Other,Amravati,Silver,Books,Fiction Novel,2,365.9,10,658.62,Net Banking,Mobile Browser,Organic Search,4,4,No
+ORD00414,CUST0286,12/07/2025,60,Male,Nagpur,Silver,Electronics,Power Bank,3,1111.45,10,3000.92,Credit Card,Website,Direct,1,1,No
+ORD00415,CUST0201,04/10/2025,34,Male,Jaipur,Platinum,Beauty,Face Wash,1,251.98,10,226.78,Net Banking,Mobile Browser,Email Campaign,8,1,No
+ORD00416,CUST0321,07/07/2025,39,Male,Mumbai,Regular,Home & Kitchen,Cookware Set,1,1956.81,0,1956.81,Debit Card,Website,Email Campaign,1,5,No
+ORD00417,CUST0087,19/12/2025,19,Other,Bengaluru,Regular,Electronics,Smart Watch,1,3336.25,10,3002.62,Cash on Delivery,Mobile Browser,Referral,5,3,No
+ORD00418,CUST0052,12/06/2025,62,Other,Nashik,Regular,Beauty,Moisturizer,1,421.4,0,421.4,Net Banking,Mobile Browser,Email Campaign,7,2,No
+ORD00419,CUST0294,08/02/2025,43,Female,Jaipur,Gold,Clothing,Formal Shirt,1,1294.69,10,1165.22,UPI,Mobile Browser,Referral,9,2,No
+ORD00420,CUST0155,07/08/2025,50,Male,Hyderabad,Silver,Electronics,Bluetooth Speaker,1,2459.07,10,2213.16,Debit Card,Mobile App,Direct,2,5,No
+ORD00421,CUST0110,03/04/2025,60,Other,Delhi,Regular,Beauty,Moisturizer,2,419.88,15,713.8,Net Banking,Mobile Browser,Direct,9,5,No
+ORD00422,CUST0211,19/03/2025,38,Female,Nashik,Gold,Books,Fiction Novel,1,343.05,0,343.05,Debit Card,Website,Social Media,5,5,No
+ORD00423,CUST0287,06/05/2025,45,Male,Pune,Regular,Home & Kitchen,Water Bottle,1,416.24,0,416.24,Debit Card,Mobile App,Organic Search,5,4,No
+ORD00424,CUST0043,06/09/2025,38,Other,Amravati,Gold,Home & Kitchen,Cookware Set,2,1783.56,20,2853.7,Cash on Delivery,Website,Organic Search,1,5,No
+ORD00425,CUST0122,03/03/2025,56,Female,Bengaluru,Regular,Beauty,Sunscreen,1,512.81,10,461.53,Net Banking,Mobile Browser,Direct,9,3,No
+ORD00426,CUST0029,21/05/2025,49,Other,Bengaluru,Silver,Clothing,Sneakers,1,2031.7,0,2031.7,UPI,Website,Referral,5,5,No
+ORD00427,CUST0011,16/03/2025,59,Other,Pune,Gold,Beauty,Hair Dryer,2,1667.89,20,2668.62,UPI,Mobile Browser,Social Media,6,5,No
+ORD00428,CUST0199,17/12/2025,18,Male,Amravati,Regular,Home & Kitchen,Bedsheet Set,1,1221.95,5,1160.85,Credit Card,Website,Social Media,4,5,No
+ORD00429,CUST0252,28/07/2025,48,Other,Hyderabad,Platinum,Clothing,Sneakers,2,2405.66,15,4089.62,Debit Card,Mobile Browser,Direct,5,5,No
+ORD00430,CUST0015,05/11/2025,21,Other,Nagpur,Silver,Electronics,Smart Watch,2,3236.46,5,6149.27,Credit Card,Mobile App,Direct,9,5,No
+ORD00431,CUST0211,22/09/2025,38,Male,Delhi,Gold,Clothing,Formal Shirt,1,1193.52,0,1193.52,Credit Card,Website,Social Media,3,5,No
+ORD00432,CUST0115,04/04/2025,19,Female,Chennai,Silver,Books,Exam Guide,2,519.04,5,986.18,Credit Card,Mobile App,Direct,7,5,No
+ORD00433,CUST0189,08/08/2025,28,Other,Mumbai,Regular,Clothing,Formal Shirt,2,1218.26,5,2314.69,Net Banking,Website,Direct,3,2,No
+ORD00434,CUST0308,17/05/2025,31,Male,Nashik,Regular,Beauty,Face Wash,1,236.17,20,188.94,Cash on Delivery,Mobile App,Organic Search,8,1,No
+ORD00435,CUST0166,26/10/2025,62,Male,Nashik,Silver,Home & Kitchen,Cookware Set,1,1898.51,0,1898.51,Cash on Delivery,Mobile Browser,Referral,8,2,No
+ORD00436,CUST0344,01/05/2025,56,Other,Pune,Regular,Home & Kitchen,Mixer Grinder,1,2556.19,5,2428.38,Net Banking,Mobile Browser,Direct,6,5,No
+ORD00437,CUST0253,22/01/2025,39,Male,Nagpur,Regular,Home & Kitchen,Bedsheet Set,2,1022,20,1635.2,Net Banking,Website,Social Media,5,3,No
+ORD00438,CUST0314,24/05/2025,34,Other,Bengaluru,Regular,Home & Kitchen,Mixer Grinder,1,3122.77,10,2810.49,Credit Card,Website,Direct,7,3,No
+ORD00439,CUST0224,19/01/2025,25,Male,Pune,Regular,Clothing,Sneakers,1,2051.93,0,2051.93,Net Banking,Website,Direct,3,5,No
+ORD00440,CUST0087,17/02/2025,65,Other,Amravati,Silver,Beauty,Face Wash,2,272.68,0,545.36,Net Banking,Mobile App,Referral,5,3,No
+ORD00441,CUST0349,13/12/2025,61,Female,Hyderabad,Regular,Electronics,Smart Watch,1,2934.09,15,2493.98,UPI,Website,Social Media,6,1,No
+ORD00442,CUST0023,18/11/2025,59,Other,Delhi,Regular,Electronics,Wireless Earbuds,1,1900.25,10,1710.23,Net Banking,Mobile App,Social Media,1,4,Yes
+ORD00443,CUST0046,05/11/2025,19,Female,Nagpur,Regular,Electronics,Bluetooth Speaker,1,2189.32,0,2189.32,Cash on Delivery,Website,Social Media,7,2,No
+ORD00444,CUST0050,08/06/2025,41,Other,Nashik,Silver,Electronics,Bluetooth Speaker,1,2388.29,15,2030.05,Cash on Delivery,Website,Email Campaign,3,4,No
+ORD00445,CUST0238,06/04/2025,61,Female,Nagpur,Platinum,Books,Business Book,1,595.77,5,565.98,Net Banking,Mobile Browser,Referral,7,2,No
+ORD00446,CUST0154,03/06/2025,33,Other,Hyderabad,Regular,Electronics,Bluetooth Speaker,1,2201.81,15,1871.54,UPI,Mobile Browser,Organic Search,3,5,No
+ORD00447,CUST0042,19/10/2025,50,Female,Mumbai,Gold,Electronics,Wireless Earbuds,1,1783.56,10,1605.2,Cash on Delivery,Mobile App,Social Media,6,3,No
+ORD00448,CUST0109,28/10/2025,29,Female,Jaipur,Regular,Beauty,Face Wash,1,273.22,5,259.56,UPI,Website,Referral,8,1,No
+ORD00449,CUST0316,24/08/2025,41,Other,Hyderabad,Gold,Electronics,Wireless Earbuds,1,1625.27,10,1462.74,UPI,Mobile App,Social Media,8,4,No
+ORD00450,CUST0224,14/01/2025,58,Other,Nashik,Regular,Electronics,Smart Watch,1,2891.18,25,2168.38,Cash on Delivery,Mobile App,Direct,3,4,No
+ORD00451,CUST0104,16/08/2025,36,Other,Hyderabad,Regular,Beauty,Face Wash,1,274.63,15,233.44,UPI,Mobile App,Direct,8,1,Yes
+ORD00452,CUST0314,29/05/2025,61,Male,Nashik,Silver,Beauty,Hair Dryer,2,1546.63,10,2783.93,Net Banking,Mobile App,Direct,7,4,No
+ORD00453,CUST0224,31/08/2025,19,Female,Amravati,Silver,Books,Exam Guide,1,527.41,10,474.67,Cash on Delivery,Website,Direct,6,4,No
+ORD00454,CUST0200,03/12/2025,44,Other,Bengaluru,Gold,Clothing,Jeans,1,1681.11,20,1344.89,Credit Card,Mobile Browser,Social Media,5,5,No
+ORD00455,CUST0121,07/11/2025,31,Other,Pune,Platinum,Home & Kitchen,Mixer Grinder,2,2599.52,0,5199.04,Debit Card,Website,Email Campaign,7,5,No
+ORD00456,CUST0062,02/02/2025,53,Female,Delhi,Regular,Clothing,Jeans,2,1754.85,0,3509.7,Debit Card,Website,Organic Search,2,4,No
+ORD00457,CUST0225,06/11/2025,47,Female,Mumbai,Gold,Books,Exam Guide,3,598.26,20,1435.82,Net Banking,Mobile App,Referral,1,5,No
+ORD00458,CUST0260,05/07/2025,49,Other,Mumbai,Regular,Electronics,Wireless Earbuds,1,1666.75,0,1666.75,Debit Card,Website,Social Media,5,5,No
+ORD00459,CUST0044,06/05/2025,35,Male,Hyderabad,Regular,Electronics,Smart Watch,1,3172.69,15,2696.79,Credit Card,Mobile App,Referral,8,4,No
+ORD00460,CUST0227,23/08/2025,27,Female,Chennai,Platinum,Beauty,Sunscreen,1,497.17,20,397.74,UPI,Website,Email Campaign,9,1,Yes
+ORD00461,CUST0339,25/11/2025,51,Male,Hyderabad,Regular,Beauty,Sunscreen,1,493.26,0,493.26,Net Banking,Website,Email Campaign,1,5,No
+ORD00462,CUST0320,17/03/2025,57,Other,Delhi,Silver,Home & Kitchen,Mixer Grinder,2,3074.53,10,5534.15,Cash on Delivery,Mobile App,Email Campaign,8,4,No
+ORD00463,CUST0160,06/03/2025,51,Male,Nagpur,Regular,Electronics,Wireless Earbuds,1,1774.44,15,1508.27,Net Banking,Mobile Browser,Email Campaign,9,3,No
+ORD00464,CUST0182,31/01/2025,25,Female,Mumbai,Regular,Clothing,Formal Shirt,2,1452.27,0,2904.54,Net Banking,Mobile Browser,Organic Search,5,4,No
+ORD00465,CUST0146,17/10/2025,60,Other,Jaipur,Silver,Beauty,Moisturizer,4,452.42,25,1357.26,Cash on Delivery,Mobile Browser,Social Media,9,2,No
+ORD00466,CUST0218,21/08/2025,26,Male,Nashik,Regular,Electronics,Bluetooth Speaker,1,2261.67,15,1922.42,Debit Card,Mobile Browser,Referral,7,1,No
+ORD00467,CUST0074,14/08/2025,50,Female,Delhi,Silver,Beauty,Hair Dryer,3,1542.82,10,4165.61,Credit Card,Mobile Browser,Referral,8,1,No
+ORD00468,CUST0061,22/03/2025,56,Male,Mumbai,Regular,Books,Fiction Novel,2,350.07,0,700.14,Net Banking,Website,Organic Search,6,5,Yes
+ORD00469,CUST0302,31/05/2025,44,Female,Amravati,Gold,Books,Programming Book,1,676.96,5,643.11,Credit Card,Mobile App,Direct,3,3,No
+ORD00470,CUST0244,04/09/2025,64,Other,Nagpur,Gold,Electronics,Wireless Earbuds,1,1646.76,0,1646.76,Net Banking,Mobile Browser,Direct,8,5,No
+ORD00471,CUST0174,16/11/2025,52,Female,Delhi,Gold,Beauty,Hair Dryer,1,1590.2,0,1590.2,UPI,Mobile App,Organic Search,7,4,No
+ORD00472,CUST0268,09/04/2025,30,Male,Chennai,Gold,Books,Exam Guide,1,509.98,10,458.98,UPI,Mobile Browser,Referral,9,3,Yes
+ORD00473,CUST0252,24/10/2025,19,Male,Hyderabad,Regular,Clothing,T-Shirt,1,614.43,15,522.27,UPI,Mobile Browser,Email Campaign,9,1,No
+ORD00474,CUST0079,27/05/2025,37,Male,Nagpur,Regular,Beauty,Moisturizer,1,468.53,10,421.68,Debit Card,Mobile App,Organic Search,5,5,No
+ORD00475,CUST0123,15/06/2025,56,Other,Nashik,Silver,Electronics,Bluetooth Speaker,1,2328.98,5,2212.53,Net Banking,Website,Organic Search,2,2,No
+ORD00476,CUST0010,15/01/2025,35,Other,Jaipur,Silver,Home & Kitchen,Mixer Grinder,1,2860.72,0,2860.72,Credit Card,Mobile Browser,Social Media,4,5,No
+ORD00477,CUST0276,14/03/2025,45,Other,Delhi,Regular,Home & Kitchen,Bedsheet Set,1,1194.8,10,1075.32,Cash on Delivery,Mobile Browser,Email Campaign,3,5,No
+ORD00478,CUST0109,09/05/2025,55,Other,Amravati,Regular,Clothing,T-Shirt,1,716.82,5,680.98,Net Banking,Mobile Browser,Organic Search,7,5,No
+ORD00479,CUST0163,12/10/2025,61,Male,Amravati,Platinum,Home & Kitchen,Mixer Grinder,1,2595.75,0,2595.75,Cash on Delivery,Website,Social Media,7,3,Yes
+ORD00480,CUST0003,21/12/2025,18,Other,Nagpur,Regular,Home & Kitchen,Cookware Set,1,2110.86,5,2005.32,Cash on Delivery,Website,Referral,1,4,No
+ORD00481,CUST0193,16/08/2025,56,Male,Hyderabad,Regular,Electronics,Wireless Earbuds,1,1973.46,15,1677.44,UPI,Mobile App,Direct,6,5,No
+ORD00482,CUST0315,24/05/2025,58,Male,Nashik,Regular,Home & Kitchen,Water Bottle,1,426.93,0,426.93,Cash on Delivery,Website,Organic Search,6,3,No
+ORD00483,CUST0253,11/04/2025,28,Other,Nashik,Silver,Home & Kitchen,Bedsheet Set,3,1161.09,0,3483.27,Net Banking,Mobile Browser,Referral,7,3,Yes
+ORD00484,CUST0141,13/05/2025,30,Other,Pune,Platinum,Books,Programming Book,1,649.75,0,649.75,Net Banking,Mobile Browser,Email Campaign,4,5,Yes
+ORD00485,CUST0209,29/11/2025,35,Female,Chennai,Regular,Books,Business Book,1,596.38,10,536.74,Debit Card,Mobile Browser,Organic Search,6,4,No
+ORD00486,CUST0293,03/01/2025,19,Other,Nashik,Platinum,Clothing,T-Shirt,1,645.07,5,612.82,Cash on Delivery,Mobile App,Social Media,6,2,No
+ORD00487,CUST0321,15/01/2025,39,Male,Nashik,Regular,Clothing,Jeans,1,1462.12,10,1315.91,Credit Card,Website,Organic Search,1,4,No
+ORD00488,CUST0032,18/02/2025,20,Male,Bengaluru,Gold,Home & Kitchen,Water Bottle,3,481.8,10,1300.86,UPI,Mobile App,Organic Search,2,2,No
+ORD00489,CUST0196,13/12/2025,43,Female,Jaipur,Gold,Beauty,Face Wash,1,259.44,0,259.44,Credit Card,Mobile Browser,Referral,1,4,No
+ORD00490,CUST0169,14/11/2025,55,Female,Mumbai,Regular,Electronics,Power Bank,1,1289.92,20,1031.94,Net Banking,Mobile Browser,Organic Search,1,4,No
+ORD00491,CUST0031,01/07/2025,26,Male,Jaipur,Regular,Books,Programming Book,3,649.4,10,1753.38,Debit Card,Website,Referral,8,1,No
+ORD00492,CUST0030,08/07/2025,33,Other,Chennai,Gold,Books,Programming Book,1,677.54,5,643.66,Cash on Delivery,Website,Social Media,9,4,Yes
+ORD00493,CUST0290,22/12/2025,39,Other,Amravati,Regular,Clothing,Jeans,2,1560.23,10,2808.41,Credit Card,Mobile App,Direct,8,3,No
+ORD00494,CUST0170,28/04/2025,65,Male,Nashik,Regular,Electronics,Power Bank,1,1080.98,0,1080.98,UPI,Website,Organic Search,4,3,No
+ORD00495,CUST0016,10/04/2025,30,Female,Amravati,Regular,Electronics,Bluetooth Speaker,1,2220.82,5,2109.78,Debit Card,Mobile Browser,Social Media,6,2,No
+ORD00496,CUST0057,21/02/2025,39,Female,Amravati,Regular,Home & Kitchen,Water Bottle,1,407.13,15,346.06,Debit Card,Website,Social Media,3,4,No
+ORD00497,CUST0192,08/03/2025,38,Other,Hyderabad,Platinum,Books,Business Book,3,548.63,0,1645.89,Credit Card,Mobile App,Referral,4,4,No
+ORD00498,CUST0261,07/05/2025,55,Male,Nashik,Silver,Books,Programming Book,3,675.3,0,2025.9,Cash on Delivery,Mobile Browser,Referral,5,5,No
+ORD00499,CUST0270,18/09/2025,62,Male,Delhi,Regular,Electronics,Smart Watch,1,3408.92,10,3068.03,Net Banking,Website,Referral,9,2,No
+ORD00500,CUST0192,22/07/2025,34,Other,Mumbai,Regular,Electronics,Smart Watch,1,3022.91,20,2418.33,UPI,Website,Direct,7,5,No
+ORD00501,CUST0163,22/06/2025,35,Male,Pune,Regular,Books,Exam Guide,1,499.98,10,449.98,Credit Card,Website,Organic Search,8,2,No
+ORD00502,CUST0037,10/02/2025,41,Female,Chennai,Regular,Home & Kitchen,Mixer Grinder,1,2829.09,10,2546.18,Credit Card,Mobile Browser,Email Campaign,4,2,No
+ORD00503,CUST0279,08/04/2025,34,Female,Amravati,Regular,Home & Kitchen,Cookware Set,2,2031.23,15,3453.09,Debit Card,Website,Direct,3,5,No
+ORD00504,CUST0108,18/03/2025,48,Female,Chennai,Silver,Books,Fiction Novel,1,354.47,15,301.3,Net Banking,Website,Direct,4,3,No
+ORD00505,CUST0192,24/12/2025,26,Other,Nagpur,Regular,Home & Kitchen,Mixer Grinder,1,2635.71,15,2240.35,UPI,Website,Email Campaign,8,4,No
+ORD00506,CUST0291,20/12/2025,20,Female,Nagpur,Platinum,Home & Kitchen,Water Bottle,1,472.89,5,449.25,Debit Card,Mobile Browser,Referral,6,4,No
+ORD00507,CUST0232,01/10/2025,58,Male,Mumbai,Regular,Books,Business Book,4,566.96,5,2154.45,Net Banking,Mobile App,Organic Search,8,2,No
+ORD00508,CUST0269,17/07/2025,22,Male,Pune,Regular,Books,Business Book,1,566.27,20,453.02,UPI,Mobile App,Email Campaign,4,4,No
+ORD00509,CUST0067,02/09/2025,31,Male,Hyderabad,Gold,Beauty,Hair Dryer,1,1386.55,10,1247.89,Cash on Delivery,Mobile App,Referral,7,5,No
+ORD00510,CUST0205,22/05/2025,56,Female,Chennai,Regular,Books,Exam Guide,1,555.8,10,500.22,Net Banking,Website,Direct,3,4,No
+ORD00511,CUST0090,22/08/2025,44,Female,Nagpur,Gold,Beauty,Face Wash,2,240.84,20,385.34,Cash on Delivery,Website,Direct,5,4,No
+ORD00512,CUST0112,22/03/2025,49,Male,Chennai,Regular,Clothing,T-Shirt,1,720.23,0,720.23,Debit Card,Mobile App,Organic Search,9,4,No
+ORD00513,CUST0346,23/01/2025,65,Male,Hyderabad,Regular,Books,Exam Guide,1,514.95,0,514.95,Cash on Delivery,Mobile App,Direct,2,4,No
+ORD00514,CUST0125,10/12/2025,63,Male,Nagpur,Regular,Electronics,Wireless Earbuds,1,1900.8,0,1900.8,Debit Card,Mobile App,Social Media,8,3,No
+ORD00515,CUST0079,28/03/2025,46,Male,Nagpur,Regular,Electronics,Wireless Earbuds,1,1669.16,15,1418.79,UPI,Mobile Browser,Referral,1,5,No
+ORD00516,CUST0158,25/11/2025,46,Female,Jaipur,Regular,Clothing,Sneakers,2,2384.87,15,4054.28,Cash on Delivery,Mobile App,Social Media,2,4,No
+ORD00517,CUST0033,08/01/2025,32,Female,Nagpur,Silver,Home & Kitchen,Water Bottle,1,406.59,0,406.59,UPI,Website,Referral,4,5,No
+ORD00518,CUST0166,05/10/2025,29,Female,Hyderabad,Silver,Electronics,Bluetooth Speaker,1,2490.94,10,2241.85,UPI,Website,Social Media,7,2,No
+ORD00519,CUST0307,08/07/2025,49,Female,Chennai,Gold,Beauty,Sunscreen,1,539.66,10,485.69,Net Banking,Mobile App,Email Campaign,4,4,No
+ORD00520,CUST0163,22/12/2025,60,Male,Mumbai,Regular,Electronics,Bluetooth Speaker,4,2527.65,10,9099.54,Net Banking,Mobile Browser,Direct,3,4,No
+ORD00521,CUST0220,11/01/2025,33,Other,Mumbai,Regular,Beauty,Sunscreen,1,527.51,0,527.51,Debit Card,Website,Email Campaign,2,4,No
+ORD00522,CUST0163,03/11/2025,59,Female,Chennai,Gold,Clothing,Jeans,1,1666,0,1666,Cash on Delivery,Mobile Browser,Email Campaign,8,2,Yes
+ORD00523,CUST0114,04/10/2025,56,Male,Chennai,Regular,Electronics,Smart Watch,2,3113.21,0,6226.42,Cash on Delivery,Mobile Browser,Organic Search,4,5,No
+ORD00524,CUST0304,14/03/2025,53,Female,Nashik,Silver,Electronics,Power Bank,1,1130.81,10,1017.73,Cash on Delivery,Mobile Browser,Direct,3,2,Yes
+ORD00525,CUST0041,08/05/2025,41,Male,Hyderabad,Regular,Home & Kitchen,Water Bottle,2,429.25,0,858.5,Cash on Delivery,Website,Referral,8,2,No
+ORD00526,CUST0154,11/01/2025,56,Other,Nagpur,Silver,Books,Business Book,2,648.19,15,1101.92,Credit Card,Website,Direct,7,5,No
+ORD00527,CUST0003,06/02/2025,18,Other,Bengaluru,Silver,Beauty,Moisturizer,1,412.66,10,371.39,Cash on Delivery,Website,Email Campaign,8,3,No
+ORD00528,CUST0290,20/01/2025,28,Female,Hyderabad,Platinum,Beauty,Hair Dryer,1,1675.88,0,1675.88,Debit Card,Mobile Browser,Direct,2,4,Yes
+ORD00529,CUST0347,05/05/2025,19,Other,Nagpur,Regular,Home & Kitchen,Mixer Grinder,2,3090.74,15,5254.26,Cash on Delivery,Mobile Browser,Social Media,6,4,No
+ORD00530,CUST0197,07/01/2025,43,Other,Jaipur,Platinum,Home & Kitchen,Water Bottle,2,499.23,15,848.69,UPI,Mobile Browser,Social Media,2,4,No
+ORD00531,CUST0046,30/09/2025,24,Other,Jaipur,Gold,Beauty,Sunscreen,2,477.82,5,907.86,Debit Card,Mobile App,Email Campaign,7,4,No
+ORD00532,CUST0214,09/09/2025,51,Male,Amravati,Gold,Clothing,Sneakers,2,1983.11,0,3966.22,Credit Card,Mobile App,Email Campaign,2,5,No
+ORD00533,CUST0031,19/08/2025,65,Female,Nashik,Regular,Clothing,Jeans,1,1504.06,20,1203.25,Cash on Delivery,Website,Referral,4,3,No
+ORD00534,CUST0345,02/02/2025,24,Female,Pune,Regular,Electronics,Smart Watch,1,2940.34,0,2940.34,UPI,Mobile Browser,Referral,4,4,No
+ORD00535,CUST0243,24/09/2025,39,Other,Hyderabad,Regular,Electronics,Wireless Earbuds,1,1933.55,5,1836.87,Debit Card,Website,Social Media,5,5,Yes
+ORD00536,CUST0206,19/06/2025,64,Female,Pune,Silver,Home & Kitchen,Bedsheet Set,1,1003.85,5,953.66,Net Banking,Website,Social Media,1,4,No
+ORD00537,CUST0165,31/07/2025,19,Other,Bengaluru,Gold,Home & Kitchen,Bedsheet Set,2,1149.45,10,2069.01,Debit Card,Mobile Browser,Direct,1,5,No
+ORD00538,CUST0052,08/08/2025,64,Male,Amravati,Silver,Clothing,Sneakers,1,2276.49,0,2276.49,Credit Card,Mobile Browser,Referral,8,5,Yes
+ORD00539,CUST0247,11/12/2025,60,Other,Nashik,Regular,Books,Fiction Novel,1,376.36,5,357.54,Credit Card,Mobile Browser,Organic Search,8,1,Yes
+ORD00540,CUST0132,17/06/2025,60,Male,Mumbai,Silver,Electronics,Power Bank,4,1087.71,20,3480.67,Net Banking,Mobile Browser,Direct,5,3,No
+ORD00541,CUST0196,04/11/2025,59,Other,Chennai,Platinum,Electronics,Bluetooth Speaker,3,2651.98,15,6762.55,Cash on Delivery,Mobile App,Social Media,6,4,No
+ORD00542,CUST0066,31/10/2025,38,Male,Jaipur,Gold,Home & Kitchen,Mixer Grinder,1,2588.61,5,2459.18,Debit Card,Mobile App,Referral,2,4,Yes
+ORD00543,CUST0309,06/07/2025,55,Female,Mumbai,Regular,Books,Programming Book,2,780.9,5,1483.71,Net Banking,Website,Email Campaign,3,4,No
+ORD00544,CUST0159,04/11/2025,50,Other,Mumbai,Regular,Clothing,Formal Shirt,2,1312.95,10,2363.31,Net Banking,Website,Social Media,1,4,No
+ORD00545,CUST0116,20/06/2025,62,Other,Pune,Platinum,Beauty,Moisturizer,2,412.81,25,619.22,Credit Card,Website,Direct,4,5,No
+ORD00546,CUST0201,14/12/2025,22,Other,Amravati,Regular,Home & Kitchen,Water Bottle,4,459.25,5,1745.15,Credit Card,Mobile Browser,Referral,6,5,No
+ORD00547,CUST0084,28/01/2025,54,Female,Delhi,Silver,Beauty,Face Wash,1,266.37,10,239.73,Debit Card,Mobile App,Social Media,5,4,No
+ORD00548,CUST0219,22/10/2025,61,Female,Pune,Regular,Clothing,Jeans,2,1443.21,15,2453.46,Cash on Delivery,Mobile App,Organic Search,3,4,No
+ORD00549,CUST0251,26/07/2025,37,Other,Jaipur,Platinum,Electronics,Bluetooth Speaker,1,2672.02,10,2404.82,Cash on Delivery,Mobile Browser,Organic Search,2,3,No
+ORD00550,CUST0343,03/03/2025,50,Female,Pune,Silver,Beauty,Hair Dryer,1,1565.55,5,1487.27,Net Banking,Website,Email Campaign,2,4,No
+ORD00551,CUST0276,02/06/2025,29,Male,Pune,Regular,Electronics,Smart Watch,1,3583.97,15,3046.37,Net Banking,Mobile Browser,Direct,2,4,No
+ORD00552,CUST0229,02/03/2025,38,Female,Pune,Regular,Electronics,Wireless Earbuds,2,1702.16,10,3063.89,Credit Card,Mobile Browser,Social Media,3,1,No
+ORD00553,CUST0337,17/09/2025,18,Female,Amravati,Regular,Electronics,Bluetooth Speaker,3,2178.48,25,4901.58,Net Banking,Website,Referral,9,3,No
+ORD00554,CUST0122,30/06/2025,20,Female,Nagpur,Regular,Beauty,Sunscreen,1,526.46,10,473.81,Credit Card,Mobile App,Referral,9,1,No
+ORD00555,CUST0333,05/08/2025,28,Male,Delhi,Regular,Books,Programming Book,1,672.72,15,571.81,Debit Card,Mobile Browser,Direct,5,3,No
+ORD00556,CUST0332,23/12/2025,50,Other,Nagpur,Regular,Clothing,Jeans,1,1697.9,25,1273.43,Credit Card,Website,Direct,6,4,No
+ORD00557,CUST0186,30/09/2025,39,Male,Nagpur,Gold,Beauty,Face Wash,4,238.61,5,906.72,Credit Card,Website,Organic Search,9,1,No
+ORD00558,CUST0251,05/03/2025,24,Other,Bengaluru,Silver,Electronics,Power Bank,4,1138.67,25,3416.01,Debit Card,Mobile Browser,Email Campaign,5,4,No
+ORD00559,CUST0207,19/07/2025,48,Other,Nagpur,Regular,Books,Fiction Novel,3,328.15,20,787.56,Net Banking,Mobile Browser,Social Media,9,4,No
+ORD00560,CUST0215,24/11/2025,63,Male,Nagpur,Regular,Clothing,Jeans,1,1698.87,0,1698.87,Debit Card,Website,Referral,4,5,Yes
+ORD00561,CUST0209,28/04/2025,38,Female,Mumbai,Regular,Home & Kitchen,Cookware Set,4,1927.61,15,6553.87,Credit Card,Mobile App,Social Media,2,5,No
+ORD00562,CUST0070,06/01/2025,48,Male,Chennai,Silver,Books,Fiction Novel,1,337.01,20,269.61,Net Banking,Mobile Browser,Organic Search,7,5,Yes
+ORD00563,CUST0339,06/08/2025,51,Other,Jaipur,Regular,Beauty,Face Wash,2,275.1,15,467.67,Cash on Delivery,Mobile App,Referral,6,3,No
+ORD00564,CUST0174,27/01/2025,61,Female,Chennai,Gold,Clothing,Jeans,1,1735.47,10,1561.92,UPI,Website,Email Campaign,7,3,No
+ORD00565,CUST0330,21/07/2025,50,Female,Delhi,Gold,Beauty,Moisturizer,1,378.21,10,340.39,Cash on Delivery,Mobile App,Email Campaign,5,5,No
+ORD00566,CUST0252,06/04/2025,30,Female,Chennai,Silver,Electronics,Power Bank,1,1173.43,0,1173.43,Credit Card,Website,Organic Search,1,2,No
+ORD00567,CUST0094,22/07/2025,52,Male,Mumbai,Platinum,Beauty,Face Wash,1,261.11,0,261.11,Cash on Delivery,Mobile App,Social Media,6,4,No
+ORD00568,CUST0216,26/02/2025,65,Male,Pune,Regular,Home & Kitchen,Bedsheet Set,1,1203.83,15,1023.26,Credit Card,Website,Email Campaign,1,3,No
+ORD00569,CUST0200,07/03/2025,26,Female,Mumbai,Gold,Electronics,Power Bank,1,1210.83,10,1089.75,Credit Card,Mobile App,Email Campaign,7,4,No
+ORD00570,CUST0149,25/06/2025,36,Male,Mumbai,Gold,Books,Fiction Novel,2,333.21,10,599.78,Credit Card,Mobile Browser,Social Media,1,4,No
+ORD00571,CUST0053,25/12/2025,62,Other,Chennai,Silver,Books,Programming Book,1,748.08,20,598.46,Credit Card,Mobile Browser,Social Media,7,3,No
+ORD00572,CUST0027,16/03/2025,42,Male,Chennai,Regular,Clothing,T-Shirt,1,590.49,25,442.87,Credit Card,Mobile App,Email Campaign,4,2,No
+ORD00573,CUST0215,26/02/2025,33,Male,Pune,Regular,Beauty,Hair Dryer,1,1490.93,0,1490.93,UPI,Mobile App,Email Campaign,5,5,No
+ORD00574,CUST0343,05/04/2025,18,Other,Chennai,Gold,Clothing,Formal Shirt,1,1429.83,0,1429.83,Credit Card,Website,Email Campaign,8,1,No
+ORD00575,CUST0309,14/02/2025,25,Female,Jaipur,Platinum,Home & Kitchen,Cookware Set,1,1825.35,10,1642.82,Credit Card,Mobile App,Direct,3,4,No
+ORD00576,CUST0079,31/08/2025,20,Female,Nashik,Regular,Electronics,Wireless Earbuds,3,1865.13,5,5315.62,Debit Card,Mobile Browser,Email Campaign,4,4,Yes
+ORD00577,CUST0067,05/09/2025,36,Female,Jaipur,Regular,Home & Kitchen,Bedsheet Set,2,1018.42,5,1935,Credit Card,Mobile Browser,Direct,9,2,No
+ORD00578,CUST0002,19/07/2025,28,Other,Nashik,Silver,Beauty,Face Wash,1,266.29,5,252.98,UPI,Mobile Browser,Direct,5,3,No
+ORD00579,CUST0122,10/10/2025,36,Female,Nagpur,Platinum,Books,Exam Guide,1,521.66,15,443.41,Debit Card,Mobile App,Email Campaign,4,2,No
+ORD00580,CUST0282,29/11/2025,34,Other,Nagpur,Regular,Electronics,Smart Watch,4,3027.82,0,12111.28,Net Banking,Website,Email Campaign,6,4,No
+ORD00581,CUST0299,01/04/2025,24,Other,Hyderabad,Platinum,Electronics,Wireless Earbuds,2,1706.83,25,2560.24,Debit Card,Mobile Browser,Referral,1,4,No
+ORD00582,CUST0223,25/10/2025,41,Female,Delhi,Regular,Books,Programming Book,2,663.98,5,1261.56,Credit Card,Website,Social Media,7,3,No
+ORD00583,CUST0202,25/05/2025,61,Other,Nashik,Regular,Clothing,Jeans,1,1772.06,0,1772.06,UPI,Website,Social Media,3,5,No
+ORD00584,CUST0330,07/01/2025,20,Female,Nashik,Gold,Beauty,Hair Dryer,1,1523.84,15,1295.26,Debit Card,Mobile App,Referral,7,1,No
+ORD00585,CUST0246,23/06/2025,54,Male,Nagpur,Regular,Electronics,Wireless Earbuds,4,1662.11,15,5651.17,Cash on Delivery,Mobile App,Social Media,2,3,No
+ORD00586,CUST0213,22/02/2025,27,Female,Nashik,Regular,Electronics,Bluetooth Speaker,2,2224.98,15,3782.47,Cash on Delivery,Website,Social Media,2,4,No
+ORD00587,CUST0145,27/02/2025,40,Female,Jaipur,Regular,Home & Kitchen,Cookware Set,1,2077.42,5,1973.55,Debit Card,Mobile App,Organic Search,2,3,No
+ORD00588,CUST0147,14/12/2025,40,Female,Amravati,Platinum,Books,Programming Book,1,711.69,10,640.52,Debit Card,Website,Organic Search,5,4,No
+ORD00589,CUST0143,17/08/2025,27,Female,Bengaluru,Platinum,Electronics,Smart Watch,2,2983.2,0,5966.4,Credit Card,Website,Email Campaign,8,2,No
+ORD00590,CUST0282,22/11/2025,49,Other,Chennai,Silver,Home & Kitchen,Bedsheet Set,1,1157.81,5,1099.92,Net Banking,Mobile App,Direct,4,4,No
+ORD00591,CUST0105,23/04/2025,19,Male,Chennai,Regular,Electronics,Power Bank,1,1285.02,15,1092.27,Credit Card,Mobile App,Organic Search,4,4,No
+ORD00592,CUST0125,31/05/2025,31,Female,Pune,Gold,Home & Kitchen,Cookware Set,2,2072.31,15,3522.93,UPI,Mobile Browser,Social Media,9,5,No
+ORD00593,CUST0305,24/02/2025,28,Female,Nagpur,Regular,Beauty,Face Wash,2,248.36,0,496.72,UPI,Mobile App,Organic Search,2,4,No
+ORD00594,CUST0173,28/09/2025,46,Other,Pune,Regular,Electronics,Power Bank,1,1128.16,15,958.94,Credit Card,Mobile App,Organic Search,5,4,No
+ORD00595,CUST0293,15/12/2025,50,Male,Nashik,Regular,Books,Programming Book,1,631.67,15,536.92,Credit Card,Website,Organic Search,8,4,Yes
+ORD00596,CUST0287,13/11/2025,56,Female,Delhi,Regular,Books,Business Book,4,556.52,0,2226.08,Cash on Delivery,Website,Social Media,7,3,No
+ORD00597,CUST0145,09/02/2025,28,Other,Mumbai,Regular,Electronics,Bluetooth Speaker,2,2262.82,0,4525.64,Net Banking,Mobile App,Email Campaign,6,1,No
+ORD00598,CUST0005,19/10/2025,40,Male,Hyderabad,Silver,Clothing,Jeans,2,1451.39,5,2757.64,Debit Card,Website,Email Campaign,8,2,No
+ORD00599,CUST0196,15/09/2025,48,Other,Pune,Regular,Clothing,T-Shirt,1,713.2,10,641.88,Credit Card,Mobile Browser,Direct,3,1,No
+ORD00600,CUST0257,15/12/2025,51,Other,Jaipur,Silver,Electronics,Wireless Earbuds,4,1711.7,0,6846.8,Debit Card,Website,Social Media,3,5,No
+ORD00601,CUST0311,31/12/2025,22,Female,Jaipur,Silver,Home & Kitchen,Cookware Set,1,2067.79,5,1964.4,Cash on Delivery,Mobile App,Organic Search,7,3,No
+ORD00602,CUST0083,14/02/2025,22,Male,Jaipur,Regular,Clothing,Formal Shirt,1,1447.12,15,1230.05,UPI,Mobile App,Social Media,8,4,No
+ORD00603,CUST0292,15/08/2025,49,Female,Bengaluru,Gold,Beauty,Moisturizer,4,468.41,15,1592.59,Cash on Delivery,Website,Referral,3,5,No
+ORD00604,CUST0022,11/07/2025,57,Other,Pune,Gold,Clothing,Sneakers,1,2388.9,25,1791.68,Credit Card,Mobile Browser,Referral,7,3,No
+ORD00605,CUST0237,24/07/2025,60,Female,Bengaluru,Regular,Electronics,Smart Watch,3,3084.63,0,9253.89,Net Banking,Website,Organic Search,4,4,No
+ORD00606,CUST0176,10/08/2025,56,Male,Nashik,Silver,Electronics,Smart Watch,2,3525.89,20,5641.42,Cash on Delivery,Mobile App,Email Campaign,6,2,No
+ORD00607,CUST0195,20/04/2025,21,Male,Hyderabad,Platinum,Beauty,Face Wash,1,277.17,0,277.17,Credit Card,Mobile App,Social Media,1,5,No
+ORD00608,CUST0232,05/02/2025,44,Other,Nashik,Silver,Electronics,Power Bank,1,1247.82,0,1247.82,Debit Card,Mobile App,Organic Search,2,4,No
+ORD00609,CUST0083,28/06/2025,62,Male,Bengaluru,Platinum,Electronics,Power Bank,1,1278.84,0,1278.84,Net Banking,Website,Organic Search,8,4,Yes
+ORD00610,CUST0235,15/06/2025,27,Male,Bengaluru,Regular,Books,Programming Book,1,732.87,10,659.58,Cash on Delivery,Website,Referral,6,1,No
+ORD00611,CUST0097,24/11/2025,44,Other,Chennai,Gold,Electronics,Power Bank,3,1306.32,10,3527.06,Net Banking,Website,Social Media,2,1,Yes
+ORD00612,CUST0158,08/01/2025,50,Female,Delhi,Silver,Home & Kitchen,Water Bottle,4,501.2,10,1804.32,Cash on Delivery,Website,Direct,6,1,No
+ORD00613,CUST0192,21/06/2025,29,Other,Jaipur,Regular,Home & Kitchen,Cookware Set,2,1888,25,2832,Cash on Delivery,Website,Email Campaign,3,4,No
+ORD00614,CUST0009,20/02/2025,57,Male,Mumbai,Silver,Beauty,Moisturizer,2,464.66,20,743.46,Net Banking,Mobile Browser,Organic Search,2,2,Yes
+ORD00615,CUST0241,21/08/2025,25,Male,Delhi,Regular,Beauty,Face Wash,2,271.84,0,543.68,Cash on Delivery,Mobile App,Email Campaign,2,3,No
+ORD00616,CUST0213,01/08/2025,20,Female,Pune,Regular,Clothing,Formal Shirt,1,1358.38,5,1290.46,Debit Card,Mobile Browser,Referral,1,5,No
+ORD00617,CUST0202,12/10/2025,21,Other,Hyderabad,Regular,Home & Kitchen,Cookware Set,1,1949.17,5,1851.71,Cash on Delivery,Mobile Browser,Social Media,4,4,Yes
+ORD00618,CUST0134,06/03/2025,53,Female,Bengaluru,Regular,Beauty,Moisturizer,1,418.42,0,418.42,UPI,Mobile App,Direct,7,5,No
+ORD00619,CUST0067,10/02/2025,47,Other,Bengaluru,Regular,Electronics,Smart Watch,1,3378.13,20,2702.5,Credit Card,Website,Social Media,1,5,No
+ORD00620,CUST0074,14/05/2025,58,Female,Jaipur,Gold,Books,Programming Book,2,754.29,5,1433.15,UPI,Website,Referral,5,2,No
+ORD00621,CUST0107,09/02/2025,43,Female,Delhi,Gold,Electronics,Wireless Earbuds,1,1723.75,0,1723.75,Cash on Delivery,Mobile App,Direct,6,5,No
+ORD00622,CUST0092,19/08/2025,60,Other,Jaipur,Gold,Electronics,Smart Watch,2,3144.18,5,5973.94,UPI,Website,Email Campaign,3,4,No
+ORD00623,CUST0079,09/04/2025,31,Male,Mumbai,Gold,Beauty,Face Wash,1,265.79,20,212.63,UPI,Website,Social Media,9,1,No
+ORD00624,CUST0283,04/09/2025,59,Male,Delhi,Gold,Clothing,T-Shirt,2,719.4,5,1366.86,Cash on Delivery,Website,Referral,2,4,No
+ORD00625,CUST0301,24/05/2025,37,Female,Nashik,Platinum,Beauty,Sunscreen,1,471.77,15,401,Cash on Delivery,Website,Direct,2,4,Yes
+ORD00626,CUST0324,08/08/2025,22,Male,Nagpur,Gold,Beauty,Moisturizer,2,435.56,10,784.01,Net Banking,Website,Referral,6,4,No
+ORD00627,CUST0166,29/09/2025,45,Female,Bengaluru,Regular,Beauty,Moisturizer,2,459.06,25,688.59,Credit Card,Mobile Browser,Email Campaign,1,3,No
+ORD00628,CUST0165,06/01/2025,32,Other,Mumbai,Regular,Home & Kitchen,Water Bottle,2,417.11,5,792.51,Net Banking,Mobile App,Referral,4,4,No
+ORD00629,CUST0102,10/12/2025,30,Female,Delhi,Silver,Clothing,T-Shirt,1,687.43,20,549.94,Debit Card,Website,Organic Search,7,2,No
+ORD00630,CUST0295,23/10/2025,18,Male,Amravati,Regular,Electronics,Power Bank,1,1166.29,5,1107.98,Cash on Delivery,Mobile App,Referral,1,4,No
+ORD00631,CUST0178,01/08/2025,43,Female,Chennai,Gold,Books,Fiction Novel,1,316.25,10,284.62,Cash on Delivery,Mobile Browser,Organic Search,5,4,No
+ORD00632,CUST0025,04/03/2025,18,Female,Mumbai,Platinum,Beauty,Moisturizer,2,420,15,714,Cash on Delivery,Mobile App,Social Media,2,1,No
+ORD00633,CUST0023,03/10/2025,25,Female,Amravati,Regular,Electronics,Smart Watch,2,3451.85,15,5868.14,Debit Card,Mobile Browser,Referral,1,3,Yes
+ORD00634,CUST0212,03/03/2025,58,Male,Mumbai,Silver,Beauty,Moisturizer,2,463.46,10,834.23,Credit Card,Mobile Browser,Direct,3,5,No
+ORD00635,CUST0125,16/05/2025,60,Other,Nashik,Silver,Beauty,Moisturizer,1,445.53,0,445.53,UPI,Website,Organic Search,2,4,No
+ORD00636,CUST0271,07/09/2025,50,Male,Amravati,Silver,Clothing,T-Shirt,2,651.95,5,1238.7,Credit Card,Mobile Browser,Organic Search,4,5,No
+ORD00637,CUST0158,14/11/2025,54,Other,Mumbai,Regular,Clothing,Jeans,3,1575.72,10,4254.44,UPI,Mobile Browser,Organic Search,7,1,No
+ORD00638,CUST0282,05/12/2025,23,Male,Hyderabad,Regular,Clothing,T-Shirt,3,611.75,0,1835.25,Cash on Delivery,Mobile Browser,Direct,6,3,No
+ORD00639,CUST0305,29/11/2025,35,Other,Jaipur,Silver,Books,Exam Guide,1,527.98,0,527.98,Cash on Delivery,Mobile App,Organic Search,7,1,No
+ORD00640,CUST0208,17/05/2025,43,Male,Mumbai,Regular,Clothing,T-Shirt,1,592.6,0,592.6,Debit Card,Website,Social Media,9,3,No
+ORD00641,CUST0157,02/01/2025,62,Female,Nagpur,Regular,Clothing,Jeans,1,1541.37,10,1387.23,UPI,Mobile App,Social Media,9,5,No
+ORD00642,CUST0088,21/06/2025,61,Female,Jaipur,Regular,Home & Kitchen,Bedsheet Set,1,993.08,10,893.77,Cash on Delivery,Mobile Browser,Organic Search,5,5,No
+ORD00643,CUST0086,15/12/2025,27,Female,Mumbai,Regular,Beauty,Sunscreen,1,454.97,0,454.97,Debit Card,Website,Direct,4,4,Yes
+ORD00644,CUST0340,30/06/2025,56,Male,Mumbai,Regular,Home & Kitchen,Cookware Set,2,1815.98,10,3268.76,Net Banking,Mobile Browser,Organic Search,6,5,No
+ORD00645,CUST0100,12/09/2025,42,Other,Mumbai,Platinum,Clothing,Sneakers,3,2299.13,0,6897.39,Net Banking,Website,Referral,7,4,No
+ORD00646,CUST0022,29/10/2025,55,Other,Bengaluru,Gold,Clothing,Formal Shirt,3,1269.77,5,3618.84,UPI,Website,Direct,5,4,No
+ORD00647,CUST0149,17/12/2025,57,Other,Nagpur,Regular,Books,Exam Guide,1,612.31,10,551.08,Debit Card,Mobile App,Email Campaign,3,4,No
+ORD00648,CUST0339,28/01/2025,18,Female,Amravati,Regular,Electronics,Power Bank,1,1154.72,10,1039.25,Debit Card,Mobile Browser,Referral,1,4,No
+ORD00649,CUST0017,10/08/2025,48,Male,Nashik,Gold,Clothing,T-Shirt,2,605.4,15,1029.18,Cash on Delivery,Website,Direct,2,4,No
+ORD00650,CUST0072,12/08/2025,61,Female,Amravati,Regular,Electronics,Bluetooth Speaker,3,2475.24,0,7425.72,Net Banking,Mobile App,Email Campaign,6,5,No
+ORD00651,CUST0161,04/04/2025,50,Other,Bengaluru,Regular,Home & Kitchen,Mixer Grinder,1,3091.11,10,2782,Cash on Delivery,Website,Direct,7,2,No
+ORD00652,CUST0155,04/08/2025,33,Other,Chennai,Regular,Beauty,Hair Dryer,1,1534.44,25,1150.83,Net Banking,Mobile Browser,Referral,3,4,No
+ORD00653,CUST0139,04/01/2025,59,Female,Bengaluru,Silver,Home & Kitchen,Mixer Grinder,2,2761.88,5,5247.57,Debit Card,Mobile Browser,Direct,9,1,No
+ORD00654,CUST0254,28/01/2025,26,Female,Nagpur,Regular,Home & Kitchen,Mixer Grinder,1,2880.12,10,2592.11,Debit Card,Mobile Browser,Organic Search,9,3,No
+ORD00655,CUST0243,03/03/2025,19,Other,Delhi,Regular,Beauty,Sunscreen,1,450,10,405,UPI,Website,Direct,4,3,No
+ORD00656,CUST0326,10/11/2025,19,Female,Nagpur,Gold,Beauty,Sunscreen,2,542.59,10,976.66,Credit Card,Mobile App,Referral,2,4,No
+ORD00657,CUST0055,29/10/2025,47,Male,Hyderabad,Regular,Books,Programming Book,1,674.67,10,607.2,Debit Card,Website,Organic Search,5,4,No
+ORD00658,CUST0182,03/12/2025,26,Male,Delhi,Regular,Books,Business Book,1,579.96,10,521.96,Credit Card,Website,Referral,1,5,No
+ORD00659,CUST0289,02/02/2025,39,Male,Nagpur,Regular,Books,Programming Book,1,738.76,5,701.82,Debit Card,Website,Organic Search,3,4,No
+ORD00660,CUST0302,29/12/2025,55,Male,Jaipur,Silver,Beauty,Hair Dryer,4,1549.93,0,6199.72,Cash on Delivery,Mobile App,Organic Search,9,3,No
+ORD00661,CUST0122,14/12/2025,24,Female,Hyderabad,Gold,Electronics,Smart Watch,1,3348.34,10,3013.51,Cash on Delivery,Mobile App,Organic Search,4,5,No
+ORD00662,CUST0165,11/07/2025,24,Other,Delhi,Regular,Books,Exam Guide,1,597.46,0,597.46,Net Banking,Mobile Browser,Social Media,1,5,No
+ORD00663,CUST0013,24/03/2025,58,Other,Mumbai,Regular,Clothing,Formal Shirt,1,1364.15,0,1364.15,Credit Card,Mobile App,Email Campaign,9,3,No
+ORD00664,CUST0293,25/11/2025,48,Other,Bengaluru,Regular,Beauty,Face Wash,1,262.53,25,196.9,Net Banking,Mobile App,Organic Search,4,5,No
+ORD00665,CUST0256,07/03/2025,32,Female,Jaipur,Silver,Beauty,Hair Dryer,2,1638.41,10,2949.14,UPI,Mobile App,Email Campaign,5,2,No
+ORD00666,CUST0313,28/05/2025,50,Male,Hyderabad,Silver,Home & Kitchen,Bedsheet Set,2,1006.44,20,1610.3,Net Banking,Mobile Browser,Organic Search,4,5,No
+ORD00667,CUST0031,17/01/2025,26,Female,Chennai,Gold,Books,Business Book,3,670.01,10,1809.03,Debit Card,Mobile Browser,Organic Search,5,3,No
+ORD00668,CUST0037,26/12/2025,44,Other,Jaipur,Platinum,Clothing,Sneakers,1,2438.83,20,1951.06,Net Banking,Website,Social Media,1,4,No
+ORD00669,CUST0117,29/06/2025,19,Female,Pune,Gold,Home & Kitchen,Mixer Grinder,1,2825.9,0,2825.9,Credit Card,Mobile Browser,Referral,5,5,No
+ORD00670,CUST0316,23/12/2025,41,Male,Nashik,Regular,Beauty,Face Wash,1,227.87,15,193.69,UPI,Mobile App,Social Media,7,1,No
+ORD00671,CUST0128,02/10/2025,21,Female,Pune,Regular,Electronics,Wireless Earbuds,1,1916,20,1532.8,Credit Card,Website,Organic Search,1,5,No
+ORD00672,CUST0040,08/03/2025,34,Other,Nashik,Silver,Home & Kitchen,Cookware Set,2,2082.2,25,3123.3,Debit Card,Mobile App,Direct,8,5,No
+ORD00673,CUST0258,27/09/2025,24,Female,Bengaluru,Gold,Home & Kitchen,Cookware Set,2,1832.34,10,3298.21,Net Banking,Website,Email Campaign,6,5,No
+ORD00674,CUST0073,06/06/2025,20,Female,Delhi,Silver,Electronics,Smart Watch,3,3472.36,10,9375.37,Cash on Delivery,Mobile App,Organic Search,4,3,No
+ORD00675,CUST0197,13/02/2025,46,Female,Nashik,Regular,Beauty,Face Wash,1,257.35,5,244.48,Credit Card,Mobile Browser,Direct,7,4,No
+ORD00676,CUST0135,14/01/2025,55,Female,Pune,Regular,Books,Fiction Novel,2,317.41,15,539.6,Net Banking,Website,Direct,6,5,No
+ORD00677,CUST0291,28/05/2025,51,Male,Nagpur,Platinum,Electronics,Wireless Earbuds,1,1997.18,20,1597.74,Cash on Delivery,Mobile Browser,Social Media,9,4,No
+ORD00678,CUST0203,08/05/2025,20,Other,Amravati,Regular,Clothing,T-Shirt,1,682.61,5,648.48,Debit Card,Mobile Browser,Referral,5,4,No
+ORD00679,CUST0239,02/04/2025,20,Male,Delhi,Silver,Electronics,Wireless Earbuds,1,1881.67,15,1599.42,Net Banking,Mobile App,Direct,1,4,No
+ORD00680,CUST0142,02/02/2025,34,Male,Nagpur,Regular,Electronics,Wireless Earbuds,1,1861.69,5,1768.61,Credit Card,Mobile App,Referral,5,5,No
+ORD00681,CUST0117,14/08/2025,21,Other,Amravati,Platinum,Electronics,Smart Watch,1,2907.11,10,2616.4,UPI,Mobile Browser,Email Campaign,1,4,No
+ORD00682,CUST0167,16/08/2025,54,Male,Hyderabad,Regular,Books,Fiction Novel,2,341.93,0,683.86,Cash on Delivery,Website,Social Media,2,3,No
+ORD00683,CUST0083,30/11/2025,41,Female,Amravati,Platinum,Electronics,Bluetooth Speaker,2,2350.23,25,3525.35,Net Banking,Mobile App,Organic Search,5,4,No
+ORD00684,CUST0194,18/09/2025,55,Female,Nagpur,Regular,Books,Programming Book,2,708.66,15,1204.72,UPI,Mobile App,Social Media,6,5,No
+ORD00685,CUST0295,27/01/2025,36,Female,Bengaluru,Regular,Books,Business Book,1,556,20,444.8,Debit Card,Mobile App,Direct,9,1,No
+ORD00686,CUST0040,29/07/2025,41,Other,Delhi,Silver,Home & Kitchen,Mixer Grinder,2,2794.12,25,4191.18,Cash on Delivery,Website,Social Media,6,4,No
+ORD00687,CUST0147,12/12/2025,39,Male,Mumbai,Regular,Books,Programming Book,3,667.72,20,1602.53,Cash on Delivery,Mobile Browser,Social Media,3,4,No
+ORD00688,CUST0284,21/08/2025,63,Male,Mumbai,Regular,Books,Business Book,2,641.99,20,1027.18,UPI,Website,Organic Search,2,4,No
+ORD00689,CUST0061,05/08/2025,39,Male,Jaipur,Silver,Clothing,T-Shirt,1,708.96,20,567.17,UPI,Mobile Browser,Organic Search,7,2,No
+ORD00690,CUST0302,12/08/2025,50,Female,Nagpur,Gold,Electronics,Bluetooth Speaker,3,2640.84,10,7130.27,Net Banking,Mobile Browser,Email Campaign,8,5,No
+ORD00691,CUST0253,24/05/2025,39,Female,Jaipur,Silver,Beauty,Hair Dryer,1,1408.32,15,1197.07,Net Banking,Mobile Browser,Referral,2,3,Yes
+ORD00692,CUST0143,15/03/2025,54,Other,Bengaluru,Regular,Beauty,Moisturizer,1,407.44,0,407.44,Debit Card,Mobile App,Organic Search,4,4,No
+ORD00693,CUST0342,13/05/2025,35,Female,Mumbai,Regular,Home & Kitchen,Cookware Set,1,1803.48,0,1803.48,Net Banking,Mobile App,Organic Search,2,5,Yes
+ORD00694,CUST0145,04/01/2025,54,Male,Delhi,Silver,Books,Fiction Novel,4,356.57,15,1212.34,Cash on Delivery,Website,Organic Search,1,4,No
+ORD00695,CUST0041,12/03/2025,65,Female,Mumbai,Regular,Electronics,Power Bank,3,1210.22,0,3630.66,Net Banking,Website,Email Campaign,2,5,Yes
+ORD00696,CUST0339,10/08/2025,58,Female,Pune,Regular,Beauty,Face Wash,2,242.31,20,387.7,Net Banking,Website,Social Media,9,4,No
+ORD00697,CUST0046,12/09/2025,51,Other,Nashik,Regular,Clothing,Formal Shirt,1,1308.57,0,1308.57,UPI,Website,Referral,4,4,No
+ORD00698,CUST0248,11/11/2025,51,Other,Nagpur,Gold,Books,Programming Book,2,635.98,10,1144.76,Credit Card,Website,Direct,4,4,No
+ORD00699,CUST0229,23/04/2025,38,Female,Hyderabad,Regular,Beauty,Hair Dryer,1,1529.33,5,1452.86,Cash on Delivery,Website,Organic Search,5,4,No
+ORD00700,CUST0138,08/09/2025,50,Female,Hyderabad,Regular,Home & Kitchen,Bedsheet Set,2,1177.23,10,2119.01,Debit Card,Website,Email Campaign,4,1,No
+ORD00701,CUST0024,28/01/2025,37,Male,Hyderabad,Regular,Beauty,Hair Dryer,2,1490.32,5,2831.61,Credit Card,Mobile Browser,Social Media,4,4,No
+ORD00702,CUST0171,11/01/2025,40,Other,Mumbai,Silver,Electronics,Bluetooth Speaker,1,2445,25,1833.75,Net Banking,Mobile App,Email Campaign,2,5,No
+ORD00703,CUST0170,28/04/2025,44,Female,Chennai,Gold,Books,Programming Book,4,759.07,5,2884.47,UPI,Mobile App,Organic Search,3,5,No
+ORD00704,CUST0127,25/05/2025,20,Male,Mumbai,Gold,Books,Fiction Novel,1,375.93,0,375.93,Cash on Delivery,Mobile Browser,Direct,4,4,No
+ORD00705,CUST0278,27/12/2025,56,Female,Mumbai,Gold,Clothing,Formal Shirt,3,1191.89,10,3218.1,Cash on Delivery,Mobile App,Referral,7,1,No
+ORD00706,CUST0296,23/08/2025,48,Male,Amravati,Regular,Home & Kitchen,Cookware Set,1,2020.78,5,1919.74,Credit Card,Website,Referral,5,5,No
+ORD00707,CUST0280,15/07/2025,63,Female,Delhi,Regular,Home & Kitchen,Bedsheet Set,1,1160.1,10,1044.09,UPI,Website,Social Media,8,5,No
+ORD00708,CUST0087,15/03/2025,31,Male,Jaipur,Regular,Beauty,Moisturizer,1,388.07,5,368.67,Credit Card,Website,Referral,2,2,No
+ORD00709,CUST0290,22/06/2025,56,Male,Pune,Regular,Beauty,Sunscreen,1,504.28,5,479.07,Credit Card,Mobile Browser,Direct,1,4,No
+ORD00710,CUST0042,29/12/2025,24,Male,Mumbai,Regular,Books,Business Book,1,626.07,5,594.77,UPI,Mobile App,Referral,9,5,No
+ORD00711,CUST0281,06/08/2025,44,Male,Pune,Regular,Electronics,Smart Watch,1,3492.3,0,3492.3,Cash on Delivery,Website,Email Campaign,9,4,No
+ORD00712,CUST0191,14/03/2025,51,Other,Amravati,Regular,Books,Exam Guide,2,539.97,10,971.95,Credit Card,Website,Social Media,4,5,No
+ORD00713,CUST0097,04/02/2025,30,Other,Mumbai,Silver,Clothing,Sneakers,1,2181.49,0,2181.49,Debit Card,Mobile App,Organic Search,1,4,Yes
+ORD00714,CUST0141,26/04/2025,36,Male,Jaipur,Silver,Books,Business Book,1,548.81,10,493.93,Debit Card,Mobile Browser,Direct,1,5,No
+ORD00715,CUST0268,24/05/2025,55,Other,Hyderabad,Regular,Home & Kitchen,Water Bottle,1,420.09,15,357.08,Net Banking,Mobile Browser,Email Campaign,2,3,No
+ORD00716,CUST0244,21/04/2025,18,Male,Mumbai,Gold,Books,Business Book,1,540.35,0,540.35,UPI,Mobile App,Referral,3,3,No
+ORD00717,CUST0182,02/03/2025,37,Other,Bengaluru,Silver,Beauty,Hair Dryer,2,1457.94,10,2624.29,Net Banking,Mobile App,Social Media,7,2,No
+ORD00718,CUST0092,09/05/2025,19,Male,Delhi,Gold,Home & Kitchen,Water Bottle,2,460.49,10,828.88,Debit Card,Mobile Browser,Direct,9,5,No
+ORD00719,CUST0003,06/01/2025,55,Male,Bengaluru,Regular,Clothing,Jeans,1,1503.01,15,1277.56,Debit Card,Website,Referral,6,4,No
+ORD00720,CUST0030,23/01/2025,54,Female,Delhi,Platinum,Electronics,Bluetooth Speaker,1,2305.17,10,2074.65,Cash on Delivery,Website,Social Media,5,3,Yes
+ORD00721,CUST0068,20/03/2025,23,Male,Mumbai,Regular,Beauty,Face Wash,1,226.59,20,181.27,UPI,Website,Organic Search,3,5,No
+ORD00722,CUST0087,09/01/2025,55,Other,Bengaluru,Silver,Books,Exam Guide,4,518.5,10,1866.6,Cash on Delivery,Website,Organic Search,6,5,No
+ORD00723,CUST0102,12/02/2025,62,Other,Hyderabad,Regular,Electronics,Smart Watch,2,3233.07,15,5496.22,UPI,Website,Email Campaign,1,3,No
+ORD00724,CUST0094,14/02/2025,64,Female,Nagpur,Regular,Books,Exam Guide,1,551.42,15,468.71,UPI,Mobile App,Organic Search,8,2,No
+ORD00725,CUST0068,07/06/2025,37,Female,Hyderabad,Silver,Clothing,Formal Shirt,1,1420.88,20,1136.7,Credit Card,Website,Social Media,4,5,No
+ORD00726,CUST0226,13/04/2025,34,Female,Delhi,Regular,Books,Exam Guide,1,596.07,5,566.27,Debit Card,Website,Referral,5,3,No
+ORD00727,CUST0148,03/10/2025,31,Male,Chennai,Silver,Beauty,Sunscreen,1,541.82,5,514.73,Debit Card,Mobile App,Referral,7,4,No
+ORD00728,CUST0240,22/09/2025,55,Male,Bengaluru,Silver,Clothing,Formal Shirt,1,1244.6,20,995.68,Net Banking,Mobile App,Email Campaign,3,4,No
+ORD00729,CUST0184,21/06/2025,37,Female,Delhi,Silver,Electronics,Bluetooth Speaker,3,2164.17,5,6167.88,UPI,Website,Referral,2,3,No
+ORD00730,CUST0260,11/07/2025,24,Male,Hyderabad,Gold,Beauty,Hair Dryer,2,1506.28,0,3012.56,Net Banking,Website,Referral,8,1,No
+ORD00731,CUST0291,24/12/2025,26,Female,Bengaluru,Gold,Electronics,Smart Watch,1,3529.34,20,2823.47,UPI,Mobile App,Email Campaign,4,5,Yes
+ORD00732,CUST0042,17/03/2025,29,Female,Nashik,Regular,Clothing,Formal Shirt,1,1217.29,0,1217.29,Credit Card,Mobile App,Referral,3,4,No
+ORD00733,CUST0343,18/12/2025,42,Male,Nashik,Gold,Home & Kitchen,Mixer Grinder,1,2732.34,10,2459.11,UPI,Website,Social Media,4,5,No
+ORD00734,CUST0178,12/12/2025,49,Other,Jaipur,Regular,Home & Kitchen,Water Bottle,1,437.38,5,415.51,Net Banking,Mobile App,Social Media,7,4,No
+ORD00735,CUST0097,23/07/2025,20,Female,Amravati,Regular,Home & Kitchen,Cookware Set,1,2054.11,10,1848.7,Debit Card,Website,Social Media,4,3,No
+ORD00736,CUST0055,18/01/2025,47,Female,Bengaluru,Silver,Beauty,Sunscreen,1,492.55,15,418.67,UPI,Mobile Browser,Direct,7,3,No
+ORD00737,CUST0133,21/08/2025,65,Other,Mumbai,Silver,Electronics,Smart Watch,1,3284.58,5,3120.35,Cash on Delivery,Mobile Browser,Email Campaign,7,2,No
+ORD00738,CUST0041,02/04/2025,27,Female,Bengaluru,Platinum,Beauty,Moisturizer,2,467.79,0,935.58,Net Banking,Website,Social Media,9,5,Yes
+ORD00739,CUST0190,08/09/2025,34,Male,Bengaluru,Silver,Books,Business Book,1,601.35,0,601.35,UPI,Mobile Browser,Email Campaign,1,5,No
+ORD00740,CUST0019,22/11/2025,52,Other,Hyderabad,Regular,Clothing,Formal Shirt,1,1175.01,5,1116.26,UPI,Mobile Browser,Organic Search,2,4,No
+ORD00741,CUST0269,23/08/2025,54,Male,Pune,Regular,Clothing,Jeans,2,1591.75,5,3024.32,Debit Card,Mobile App,Social Media,4,5,No
+ORD00742,CUST0132,23/11/2025,64,Other,Mumbai,Gold,Books,Fiction Novel,1,390.48,0,390.48,Cash on Delivery,Mobile App,Social Media,7,3,No
+ORD00743,CUST0243,05/05/2025,31,Male,Amravati,Gold,Books,Exam Guide,4,569.49,10,2050.16,Credit Card,Website,Referral,1,4,No
+ORD00744,CUST0307,28/07/2025,58,Male,Mumbai,Regular,Electronics,Power Bank,3,1259.05,5,3588.29,UPI,Mobile Browser,Email Campaign,7,2,No
+ORD00745,CUST0244,24/08/2025,53,Female,Bengaluru,Regular,Clothing,T-Shirt,2,689.13,10,1240.43,Debit Card,Website,Social Media,6,4,No
+ORD00746,CUST0288,11/05/2025,40,Female,Nashik,Gold,Beauty,Hair Dryer,1,1580.25,10,1422.23,Net Banking,Website,Email Campaign,2,4,No
+ORD00747,CUST0213,27/10/2025,19,Male,Chennai,Gold,Home & Kitchen,Cookware Set,1,1905.36,0,1905.36,Credit Card,Website,Referral,6,4,No
+ORD00748,CUST0092,22/04/2025,28,Other,Hyderabad,Silver,Clothing,Sneakers,2,2391.24,0,4782.48,Debit Card,Mobile App,Direct,2,4,No
+ORD00749,CUST0273,18/12/2025,43,Female,Hyderabad,Silver,Books,Exam Guide,1,538.94,0,538.94,Cash on Delivery,Website,Direct,6,4,Yes
+ORD00750,CUST0335,26/08/2025,44,Male,Hyderabad,Regular,Clothing,Jeans,1,1441.17,15,1224.99,UPI,Mobile Browser,Social Media,2,4,No
+ORD00751,CUST0242,16/06/2025,61,Female,Bengaluru,Regular,Clothing,T-Shirt,1,689.7,20,551.76,Net Banking,Mobile Browser,Direct,3,4,No
+ORD00752,CUST0151,03/05/2025,22,Female,Nashik,Silver,Books,Programming Book,3,654.85,5,1866.32,Cash on Delivery,Mobile App,Referral,4,4,No
+ORD00753,CUST0082,26/02/2025,33,Male,Mumbai,Regular,Beauty,Sunscreen,2,557.01,10,1002.62,UPI,Mobile Browser,Direct,6,5,No
+ORD00754,CUST0332,14/05/2025,52,Other,Pune,Regular,Books,Business Book,3,549.29,5,1565.48,UPI,Website,Direct,9,3,No
+ORD00755,CUST0135,14/08/2025,55,Female,Nagpur,Regular,Electronics,Bluetooth Speaker,1,2649.66,10,2384.69,Debit Card,Mobile App,Social Media,2,2,No
+ORD00756,CUST0176,23/08/2025,36,Other,Delhi,Regular,Beauty,Sunscreen,1,486.3,10,437.67,Cash on Delivery,Mobile Browser,Email Campaign,8,5,No
+ORD00757,CUST0150,28/05/2025,37,Other,Nagpur,Silver,Books,Exam Guide,1,587.12,0,587.12,Debit Card,Website,Direct,6,4,No
+ORD00758,CUST0015,30/05/2025,31,Other,Amravati,Regular,Home & Kitchen,Water Bottle,2,473.81,0,947.62,UPI,Website,Email Campaign,5,4,No
+ORD00759,CUST0332,26/11/2025,28,Other,Delhi,Regular,Books,Business Book,1,658.8,25,494.1,Cash on Delivery,Mobile App,Organic Search,9,2,No
+ORD00760,CUST0292,03/03/2025,58,Female,Chennai,Gold,Home & Kitchen,Water Bottle,1,427.21,5,405.85,Credit Card,Website,Organic Search,6,4,No
+ORD00761,CUST0029,01/10/2025,46,Other,Chennai,Regular,Beauty,Face Wash,4,252.91,5,961.06,Debit Card,Mobile Browser,Social Media,9,5,No
+ORD00762,CUST0098,08/11/2025,64,Female,Nagpur,Silver,Clothing,Jeans,2,1600.54,0,3201.08,UPI,Mobile App,Social Media,5,2,No
+ORD00763,CUST0060,13/06/2025,46,Female,Delhi,Regular,Clothing,Sneakers,1,2239.88,15,1903.9,Net Banking,Mobile Browser,Social Media,2,3,No
+ORD00764,CUST0315,27/02/2025,47,Female,Amravati,Gold,Books,Business Book,1,541.27,5,514.21,Net Banking,Website,Direct,8,3,No
+ORD00765,CUST0258,03/06/2025,37,Other,Delhi,Regular,Clothing,Formal Shirt,1,1317.06,25,987.79,Credit Card,Website,Organic Search,9,3,No
+ORD00766,CUST0094,11/12/2025,30,Female,Nashik,Regular,Home & Kitchen,Bedsheet Set,1,1033.27,15,878.28,Net Banking,Website,Email Campaign,8,4,No
+ORD00767,CUST0203,20/10/2025,28,Female,Jaipur,Silver,Books,Business Book,1,579.61,10,521.65,Debit Card,Mobile Browser,Direct,6,3,No
+ORD00768,CUST0157,30/08/2025,39,Other,Bengaluru,Gold,Books,Business Book,2,575.56,20,920.9,Debit Card,Website,Email Campaign,5,4,Yes
+ORD00769,CUST0072,29/01/2025,47,Male,Pune,Gold,Beauty,Hair Dryer,2,1351.87,20,2162.99,Credit Card,Mobile App,Email Campaign,6,4,Yes
+ORD00770,CUST0317,13/10/2025,50,Male,Amravati,Regular,Home & Kitchen,Cookware Set,1,1888.69,5,1794.26,Credit Card,Mobile App,Email Campaign,4,5,No
+ORD00771,CUST0301,19/07/2025,42,Female,Mumbai,Regular,Beauty,Hair Dryer,4,1662.41,15,5652.19,Debit Card,Website,Referral,8,3,No
+ORD00772,CUST0302,07/02/2025,37,Other,Nashik,Silver,Home & Kitchen,Bedsheet Set,3,1016.87,0,3050.61,Cash on Delivery,Mobile App,Email Campaign,7,5,No
+ORD00773,CUST0161,13/03/2025,41,Male,Nashik,Regular,Books,Exam Guide,1,593.89,10,534.5,Cash on Delivery,Mobile App,Direct,2,5,No
+ORD00774,CUST0329,06/11/2025,44,Male,Hyderabad,Gold,Home & Kitchen,Cookware Set,1,2116.06,5,2010.26,UPI,Mobile Browser,Organic Search,1,3,No
+ORD00775,CUST0252,16/09/2025,36,Other,Bengaluru,Silver,Books,Exam Guide,1,547.9,0,547.9,UPI,Mobile Browser,Organic Search,6,5,No
+ORD00776,CUST0038,14/02/2025,61,Male,Amravati,Regular,Books,Fiction Novel,1,376.49,15,320.02,Credit Card,Mobile Browser,Email Campaign,8,4,No
+ORD00777,CUST0004,21/12/2025,57,Male,Pune,Regular,Electronics,Smart Watch,2,3119.23,10,5614.61,Debit Card,Website,Social Media,7,2,No
+ORD00778,CUST0296,01/12/2025,27,Female,Nagpur,Regular,Home & Kitchen,Water Bottle,1,481.01,10,432.91,Credit Card,Mobile App,Organic Search,6,5,No
+ORD00779,CUST0104,17/06/2025,37,Female,Hyderabad,Platinum,Books,Fiction Novel,2,356.59,25,534.88,Credit Card,Mobile App,Email Campaign,4,5,No
+ORD00780,CUST0229,12/07/2025,46,Male,Nashik,Regular,Electronics,Smart Watch,3,3544.85,0,10634.55,Cash on Delivery,Mobile Browser,Organic Search,4,4,No
+ORD00781,CUST0310,25/03/2025,40,Other,Bengaluru,Regular,Electronics,Smart Watch,1,3287.13,10,2958.42,Credit Card,Mobile App,Referral,2,5,No
+ORD00782,CUST0182,04/01/2025,41,Male,Mumbai,Regular,Home & Kitchen,Bedsheet Set,1,1017.1,10,915.39,Debit Card,Mobile App,Organic Search,7,4,No
+ORD00783,CUST0005,15/06/2025,26,Other,Nagpur,Regular,Beauty,Hair Dryer,1,1668.2,15,1417.97,Cash on Delivery,Mobile App,Organic Search,4,3,No
+ORD00784,CUST0078,01/08/2025,65,Other,Nagpur,Regular,Books,Programming Book,3,731.79,5,2085.6,UPI,Mobile App,Organic Search,7,3,No
+ORD00785,CUST0170,16/05/2025,19,Male,Pune,Gold,Beauty,Sunscreen,1,518.78,20,415.02,Credit Card,Website,Organic Search,1,5,No
+ORD00786,CUST0034,21/02/2025,25,Male,Delhi,Platinum,Books,Business Book,2,635.37,0,1270.74,Net Banking,Website,Social Media,4,2,No
+ORD00787,CUST0050,07/03/2025,48,Male,Jaipur,Regular,Books,Fiction Novel,1,351.15,20,280.92,Credit Card,Mobile Browser,Social Media,9,4,No
+ORD00788,CUST0129,25/05/2025,29,Other,Amravati,Regular,Clothing,Jeans,2,1701.6,15,2892.72,Cash on Delivery,Mobile Browser,Referral,2,3,No
+ORD00789,CUST0198,05/12/2025,58,Female,Nashik,Platinum,Books,Exam Guide,2,510.94,5,970.79,UPI,Mobile App,Organic Search,1,5,No
+ORD00790,CUST0135,26/06/2025,52,Male,Mumbai,Gold,Clothing,Jeans,1,1444.12,10,1299.71,Net Banking,Website,Email Campaign,7,3,No
+ORD00791,CUST0135,22/08/2025,22,Male,Hyderabad,Silver,Clothing,Formal Shirt,1,1419.38,15,1206.47,Net Banking,Mobile App,Organic Search,6,5,No
+ORD00792,CUST0284,06/03/2025,23,Other,Nagpur,Regular,Clothing,Sneakers,2,2038.21,15,3464.96,Net Banking,Mobile App,Social Media,5,4,No
+ORD00793,CUST0186,19/03/2025,52,Female,Chennai,Regular,Clothing,T-Shirt,1,691.48,10,622.33,Credit Card,Mobile App,Social Media,9,4,No
+ORD00794,CUST0206,09/11/2025,36,Male,Chennai,Platinum,Books,Programming Book,2,745.67,0,1491.34,Cash on Delivery,Website,Email Campaign,4,3,No
+ORD00795,CUST0211,09/06/2025,26,Female,Delhi,Gold,Clothing,Formal Shirt,1,1241.88,10,1117.69,Credit Card,Website,Social Media,2,2,No
+ORD00796,CUST0206,26/04/2025,25,Other,Jaipur,Platinum,Beauty,Hair Dryer,1,1432.03,5,1360.43,Credit Card,Mobile App,Direct,5,3,Yes
+ORD00797,CUST0278,09/06/2025,65,Other,Delhi,Regular,Clothing,Formal Shirt,2,1173.08,0,2346.16,Debit Card,Website,Organic Search,8,1,No
+ORD00798,CUST0046,30/12/2025,64,Other,Jaipur,Gold,Beauty,Moisturizer,1,421.11,10,379,Credit Card,Mobile Browser,Direct,8,1,No
+ORD00799,CUST0129,22/05/2025,40,Female,Pune,Regular,Beauty,Hair Dryer,1,1384.71,15,1177,Cash on Delivery,Mobile App,Referral,9,4,No
+ORD00800,CUST0342,29/12/2025,42,Female,Jaipur,Regular,Beauty,Sunscreen,1,523.22,0,523.22,UPI,Mobile Browser,Organic Search,7,4,No
+ORD00801,CUST0226,04/08/2025,47,Other,Chennai,Regular,Electronics,Smart Watch,1,3353.52,20,2682.82,Cash on Delivery,Mobile Browser,Direct,1,4,No
+ORD00802,CUST0130,20/02/2025,40,Other,Bengaluru,Regular,Electronics,Smart Watch,1,2897,20,2317.6,Credit Card,Website,Direct,7,5,No
+ORD00803,CUST0179,24/03/2025,29,Male,Mumbai,Regular,Electronics,Bluetooth Speaker,1,2683.24,5,2549.08,Net Banking,Mobile Browser,Social Media,9,4,No
+ORD00804,CUST0104,10/06/2025,34,Other,Delhi,Regular,Home & Kitchen,Cookware Set,1,2011.77,10,1810.59,Cash on Delivery,Website,Social Media,3,5,No
+ORD00805,CUST0092,17/09/2025,43,Other,Mumbai,Regular,Clothing,Formal Shirt,1,1224.28,5,1163.07,UPI,Mobile Browser,Referral,9,4,No
+ORD00806,CUST0151,10/03/2025,57,Other,Mumbai,Regular,Beauty,Moisturizer,1,409.43,5,388.96,Credit Card,Website,Organic Search,2,5,No
+ORD00807,CUST0226,22/12/2025,59,Female,Nagpur,Regular,Clothing,Jeans,2,1536.37,10,2765.47,Credit Card,Mobile App,Referral,4,5,Yes
+ORD00808,CUST0199,31/07/2025,65,Male,Bengaluru,Gold,Beauty,Hair Dryer,1,1531.9,10,1378.71,Debit Card,Website,Email Campaign,9,4,No
+ORD00809,CUST0297,10/03/2025,26,Female,Chennai,Silver,Home & Kitchen,Water Bottle,1,440.35,25,330.26,Net Banking,Website,Organic Search,4,5,No
+ORD00810,CUST0295,11/10/2025,21,Male,Jaipur,Regular,Books,Programming Book,2,740.5,10,1332.9,Net Banking,Website,Organic Search,4,4,No
+ORD00811,CUST0182,27/06/2025,22,Other,Amravati,Silver,Clothing,T-Shirt,1,664.94,0,664.94,UPI,Mobile Browser,Referral,3,2,No
+ORD00812,CUST0346,21/04/2025,37,Male,Nashik,Silver,Beauty,Hair Dryer,2,1661.11,25,2491.66,Net Banking,Website,Social Media,5,4,No
+ORD00813,CUST0272,03/07/2025,44,Other,Nagpur,Gold,Books,Exam Guide,3,612.48,0,1837.44,Credit Card,Mobile Browser,Social Media,2,4,No
+ORD00814,CUST0199,15/02/2025,44,Male,Delhi,Regular,Clothing,T-Shirt,2,655.78,0,1311.56,Debit Card,Mobile App,Organic Search,7,4,No
+ORD00815,CUST0325,16/02/2025,23,Male,Delhi,Gold,Home & Kitchen,Cookware Set,1,1889.89,5,1795.4,Net Banking,Website,Organic Search,7,3,No
+ORD00816,CUST0015,28/03/2025,54,Other,Bengaluru,Gold,Books,Fiction Novel,4,319.55,5,1214.29,Credit Card,Mobile App,Referral,9,2,No
+ORD00817,CUST0226,16/12/2025,63,Female,Chennai,Regular,Beauty,Sunscreen,1,557.34,0,557.34,Cash on Delivery,Mobile App,Referral,6,4,No
+ORD00818,CUST0309,28/06/2025,27,Other,Bengaluru,Platinum,Electronics,Wireless Earbuds,2,1743.42,5,3312.5,Net Banking,Website,Direct,9,1,No
+ORD00819,CUST0338,09/09/2025,63,Other,Mumbai,Gold,Electronics,Wireless Earbuds,1,1764.81,0,1764.81,UPI,Mobile Browser,Email Campaign,7,2,No
+ORD00820,CUST0321,11/03/2025,45,Male,Hyderabad,Regular,Books,Business Book,2,624.9,5,1187.31,Cash on Delivery,Mobile App,Direct,4,4,No
+ORD00821,CUST0022,28/05/2025,30,Female,Amravati,Gold,Electronics,Bluetooth Speaker,1,2481.9,5,2357.8,Net Banking,Mobile Browser,Social Media,1,4,No
+ORD00822,CUST0223,07/04/2025,65,Other,Chennai,Gold,Home & Kitchen,Mixer Grinder,1,2549.08,5,2421.63,Net Banking,Website,Organic Search,9,2,No
+ORD00823,CUST0293,13/06/2025,58,Other,Pune,Regular,Clothing,T-Shirt,1,611.56,0,611.56,Cash on Delivery,Mobile App,Organic Search,4,4,No
+ORD00824,CUST0023,19/06/2025,27,Female,Jaipur,Regular,Home & Kitchen,Mixer Grinder,3,2926.31,20,7023.14,Debit Card,Website,Referral,7,2,Yes
+ORD00825,CUST0250,29/07/2025,34,Other,Pune,Silver,Home & Kitchen,Water Bottle,3,469.68,20,1127.23,Cash on Delivery,Mobile App,Direct,7,1,No
+ORD00826,CUST0132,08/09/2025,61,Other,Hyderabad,Regular,Clothing,Jeans,1,1480.26,0,1480.26,Debit Card,Website,Referral,9,4,No
+ORD00827,CUST0019,14/04/2025,48,Male,Mumbai,Regular,Home & Kitchen,Mixer Grinder,2,2763.26,20,4421.22,UPI,Website,Social Media,9,3,Yes
+ORD00828,CUST0258,15/03/2025,30,Female,Bengaluru,Regular,Electronics,Wireless Earbuds,1,1863.67,5,1770.49,UPI,Mobile App,Email Campaign,1,5,No
+ORD00829,CUST0116,20/07/2025,29,Other,Nashik,Regular,Home & Kitchen,Water Bottle,1,424.86,10,382.37,Cash on Delivery,Mobile App,Direct,5,4,No
+ORD00830,CUST0034,08/10/2025,44,Other,Chennai,Regular,Electronics,Smart Watch,2,3082.62,0,6165.24,Credit Card,Mobile Browser,Email Campaign,1,3,Yes
+ORD00831,CUST0291,15/07/2025,25,Female,Pune,Silver,Home & Kitchen,Mixer Grinder,1,2583.94,0,2583.94,UPI,Mobile App,Direct,1,5,No
+ORD00832,CUST0326,02/05/2025,47,Male,Nagpur,Regular,Books,Business Book,1,621.32,5,590.25,Debit Card,Mobile App,Social Media,5,4,No
+ORD00833,CUST0154,24/03/2025,27,Female,Delhi,Regular,Home & Kitchen,Water Bottle,4,443.46,5,1685.15,Net Banking,Mobile App,Direct,1,4,No
+ORD00834,CUST0173,24/08/2025,38,Other,Hyderabad,Regular,Clothing,Formal Shirt,1,1286.06,20,1028.85,Net Banking,Mobile App,Social Media,8,5,No
+ORD00835,CUST0210,13/11/2025,41,Other,Amravati,Regular,Clothing,Jeans,1,1773.7,15,1507.64,Credit Card,Website,Organic Search,8,4,No
+ORD00836,CUST0283,16/11/2025,28,Other,Hyderabad,Platinum,Books,Business Book,1,649.94,15,552.45,Cash on Delivery,Mobile App,Direct,4,3,No
+ORD00837,CUST0295,15/12/2025,30,Female,Hyderabad,Regular,Electronics,Smart Watch,1,3349.56,5,3182.08,Credit Card,Mobile Browser,Social Media,3,4,No
+ORD00838,CUST0044,18/11/2025,19,Female,Pune,Regular,Beauty,Moisturizer,2,448.54,10,807.37,UPI,Website,Email Campaign,2,5,No
+ORD00839,CUST0149,16/11/2025,37,Female,Chennai,Regular,Clothing,Jeans,4,1548.26,0,6193.04,Credit Card,Mobile App,Direct,8,4,No
+ORD00840,CUST0340,24/05/2025,27,Male,Mumbai,Gold,Electronics,Power Bank,1,1225.81,10,1103.23,Credit Card,Website,Direct,4,5,No
+ORD00841,CUST0011,05/07/2025,49,Other,Jaipur,Regular,Beauty,Hair Dryer,1,1356.58,10,1220.92,Debit Card,Mobile App,Email Campaign,3,4,Yes
+ORD00842,CUST0165,18/03/2025,36,Other,Mumbai,Regular,Electronics,Smart Watch,1,3091.27,5,2936.71,Cash on Delivery,Mobile App,Referral,4,5,No
+ORD00843,CUST0086,20/09/2025,21,Other,Nashik,Silver,Books,Business Book,4,588.21,5,2235.2,Debit Card,Website,Direct,9,2,No
+ORD00844,CUST0320,04/12/2025,18,Other,Jaipur,Regular,Home & Kitchen,Mixer Grinder,1,3132.98,10,2819.68,Cash on Delivery,Mobile App,Direct,9,1,No
+ORD00845,CUST0209,21/06/2025,63,Male,Nagpur,Platinum,Beauty,Hair Dryer,1,1571.73,10,1414.56,Debit Card,Mobile Browser,Social Media,9,5,No
+ORD00846,CUST0059,13/02/2025,19,Female,Mumbai,Regular,Beauty,Moisturizer,1,462.39,20,369.91,Credit Card,Website,Organic Search,6,5,No
+ORD00847,CUST0317,07/01/2025,22,Female,Jaipur,Silver,Clothing,Jeans,2,1744.02,0,3488.04,Cash on Delivery,Mobile Browser,Email Campaign,6,5,No
+ORD00848,CUST0120,11/02/2025,31,Female,Mumbai,Regular,Electronics,Wireless Earbuds,1,1674.93,20,1339.94,Net Banking,Mobile App,Direct,2,1,No
+ORD00849,CUST0260,13/12/2025,18,Female,Nagpur,Platinum,Clothing,Sneakers,2,2070.06,5,3933.11,Debit Card,Mobile App,Referral,1,4,No
+ORD00850,CUST0326,06/04/2025,55,Male,Jaipur,Regular,Books,Programming Book,2,738.24,0,1476.48,Debit Card,Mobile App,Direct,4,3,No
+ORD00851,CUST0033,16/12/2025,49,Male,Pune,Silver,Home & Kitchen,Cookware Set,2,1931.77,10,3477.19,Cash on Delivery,Mobile App,Direct,3,2,No
+ORD00852,CUST0164,24/12/2025,46,Male,Delhi,Regular,Electronics,Wireless Earbuds,1,1925.47,20,1540.38,Debit Card,Website,Email Campaign,2,4,No
+ORD00853,CUST0207,29/07/2025,47,Male,Delhi,Regular,Books,Programming Book,1,656.27,10,590.64,Cash on Delivery,Website,Organic Search,8,4,No
+ORD00854,CUST0095,07/07/2025,31,Female,Pune,Regular,Clothing,Formal Shirt,1,1418.89,0,1418.89,Credit Card,Website,Email Campaign,3,3,No
+ORD00855,CUST0256,09/10/2025,45,Male,Nagpur,Silver,Clothing,T-Shirt,1,607.64,15,516.49,UPI,Website,Organic Search,4,4,No
+ORD00856,CUST0007,23/09/2025,37,Other,Nagpur,Regular,Electronics,Bluetooth Speaker,2,2480.93,0,4961.86,Debit Card,Mobile Browser,Referral,4,4,Yes
+ORD00857,CUST0243,11/07/2025,22,Female,Delhi,Regular,Beauty,Face Wash,1,254.13,5,241.42,Credit Card,Mobile App,Email Campaign,3,4,No
+ORD00858,CUST0066,24/05/2025,38,Other,Jaipur,Platinum,Clothing,Formal Shirt,2,1427.93,10,2570.27,Credit Card,Mobile Browser,Referral,6,5,No
+ORD00859,CUST0076,10/01/2025,57,Male,Mumbai,Silver,Books,Programming Book,2,668.36,10,1203.05,Cash on Delivery,Mobile Browser,Email Campaign,2,4,No
+ORD00860,CUST0115,31/12/2025,58,Female,Bengaluru,Regular,Electronics,Power Bank,1,1131,15,961.35,Net Banking,Website,Referral,1,4,No
+ORD00861,CUST0306,02/10/2025,56,Female,Amravati,Gold,Clothing,Formal Shirt,4,1308.62,5,4972.76,Credit Card,Mobile Browser,Referral,4,5,No
+ORD00862,CUST0013,06/01/2025,19,Other,Hyderabad,Regular,Home & Kitchen,Water Bottle,2,446.88,15,759.7,Cash on Delivery,Mobile App,Direct,4,3,No
+ORD00863,CUST0233,21/05/2025,36,Female,Jaipur,Regular,Beauty,Sunscreen,1,533.43,0,533.43,UPI,Mobile App,Organic Search,4,5,No
+ORD00864,CUST0314,09/10/2025,20,Other,Amravati,Regular,Home & Kitchen,Bedsheet Set,1,1066.3,15,906.35,Net Banking,Mobile App,Referral,7,2,No
+ORD00865,CUST0185,22/02/2025,40,Male,Mumbai,Regular,Electronics,Smart Watch,1,3532.57,0,3532.57,UPI,Website,Direct,4,2,No
+ORD00866,CUST0230,21/03/2025,28,Female,Amravati,Regular,Books,Fiction Novel,1,364.42,5,346.2,UPI,Mobile Browser,Referral,2,5,No
+ORD00867,CUST0071,22/01/2025,50,Male,Bengaluru,Regular,Electronics,Wireless Earbuds,2,1896.13,10,3413.03,Cash on Delivery,Mobile App,Referral,4,5,No
+ORD00868,CUST0299,04/02/2025,49,Female,Bengaluru,Silver,Home & Kitchen,Bedsheet Set,1,1162.97,5,1104.82,Net Banking,Website,Referral,1,3,No
+ORD00869,CUST0312,15/11/2025,34,Male,Nashik,Regular,Clothing,Sneakers,1,2239.54,20,1791.63,Debit Card,Website,Organic Search,9,1,No
+ORD00870,CUST0022,20/09/2025,42,Female,Nashik,Regular,Home & Kitchen,Bedsheet Set,1,1136.02,10,1022.42,Net Banking,Mobile Browser,Email Campaign,4,3,No
+ORD00871,CUST0013,18/10/2025,37,Female,Nashik,Gold,Clothing,Formal Shirt,1,1185.55,10,1066.99,Debit Card,Mobile App,Direct,5,3,No
+ORD00872,CUST0342,09/09/2025,33,Female,Jaipur,Regular,Beauty,Moisturizer,1,414.11,15,351.99,UPI,Mobile App,Referral,5,5,No
+ORD00873,CUST0189,15/07/2025,31,Other,Nashik,Platinum,Electronics,Wireless Earbuds,3,1988.34,5,5666.77,Debit Card,Mobile App,Email Campaign,3,2,No
+ORD00874,CUST0326,14/03/2025,65,Other,Pune,Gold,Beauty,Face Wash,1,226.92,0,226.92,Cash on Delivery,Mobile App,Organic Search,4,3,No
+ORD00875,CUST0289,22/12/2025,48,Female,Nagpur,Regular,Electronics,Wireless Earbuds,2,1800.28,20,2880.45,Cash on Delivery,Mobile Browser,Direct,5,1,No
+ORD00876,CUST0144,07/01/2025,63,Male,Delhi,Regular,Electronics,Wireless Earbuds,1,1948.86,5,1851.42,Debit Card,Mobile App,Email Campaign,1,5,No
+ORD00877,CUST0119,23/01/2025,63,Other,Pune,Regular,Clothing,Jeans,2,1725.24,25,2587.86,UPI,Mobile Browser,Email Campaign,7,4,No
+ORD00878,CUST0178,10/10/2025,44,Female,Jaipur,Regular,Beauty,Hair Dryer,1,1473.18,20,1178.54,Cash on Delivery,Website,Email Campaign,6,5,No
+ORD00879,CUST0184,14/02/2025,59,Male,Delhi,Gold,Clothing,Sneakers,2,2177.39,25,3266.09,Credit Card,Mobile App,Email Campaign,3,4,No
+ORD00880,CUST0106,23/03/2025,62,Male,Mumbai,Gold,Books,Programming Book,1,713.19,15,606.21,UPI,Mobile Browser,Referral,3,5,No
+ORD00881,CUST0167,26/03/2025,64,Male,Chennai,Platinum,Electronics,Wireless Earbuds,1,1720.87,10,1548.78,Net Banking,Mobile Browser,Direct,6,4,No
+ORD00882,CUST0097,26/04/2025,63,Female,Chennai,Gold,Clothing,Formal Shirt,2,1366.71,25,2050.07,Cash on Delivery,Mobile App,Organic Search,8,3,No
+ORD00883,CUST0016,23/11/2025,36,Female,Nashik,Regular,Home & Kitchen,Water Bottle,2,434.98,0,869.96,UPI,Mobile App,Email Campaign,4,1,No
+ORD00884,CUST0107,24/12/2025,37,Male,Jaipur,Silver,Beauty,Face Wash,1,244.66,5,232.43,Cash on Delivery,Mobile Browser,Referral,6,4,No
+ORD00885,CUST0051,29/06/2025,45,Other,Jaipur,Silver,Books,Fiction Novel,2,390.23,10,702.41,Debit Card,Mobile Browser,Direct,8,3,No
+ORD00886,CUST0324,01/09/2025,24,Male,Hyderabad,Gold,Electronics,Power Bank,1,1208.69,20,966.95,Credit Card,Mobile Browser,Direct,2,2,No
+ORD00887,CUST0066,21/04/2025,55,Other,Pune,Platinum,Electronics,Bluetooth Speaker,1,2570.34,20,2056.27,Cash on Delivery,Mobile App,Referral,2,1,No
+ORD00888,CUST0061,02/10/2025,62,Other,Delhi,Regular,Clothing,Sneakers,1,2253.48,15,1915.46,Cash on Delivery,Website,Social Media,1,3,No
+ORD00889,CUST0335,09/02/2025,29,Male,Pune,Regular,Electronics,Bluetooth Speaker,2,2385.31,10,4293.56,Credit Card,Website,Referral,8,3,No
+ORD00890,CUST0310,01/03/2025,54,Female,Delhi,Silver,Beauty,Sunscreen,2,538.93,20,862.29,Cash on Delivery,Mobile App,Referral,3,3,No
+ORD00891,CUST0341,26/12/2025,40,Male,Hyderabad,Silver,Home & Kitchen,Mixer Grinder,1,2540.66,5,2413.63,Credit Card,Mobile App,Organic Search,2,2,No
+ORD00892,CUST0245,04/12/2025,22,Other,Nagpur,Silver,Electronics,Smart Watch,1,3011.5,0,3011.5,UPI,Mobile Browser,Organic Search,6,4,Yes
+ORD00893,CUST0137,06/01/2025,55,Other,Pune,Regular,Clothing,Jeans,1,1486.89,15,1263.86,Credit Card,Website,Social Media,9,3,No
+ORD00894,CUST0037,20/02/2025,27,Other,Nagpur,Gold,Beauty,Sunscreen,1,502.22,10,452,Credit Card,Mobile App,Direct,9,4,No
+ORD00895,CUST0209,17/11/2025,21,Male,Pune,Gold,Books,Fiction Novel,1,334.02,15,283.92,Cash on Delivery,Mobile App,Social Media,4,5,No
+ORD00896,CUST0326,07/03/2025,28,Female,Jaipur,Silver,Home & Kitchen,Bedsheet Set,1,1192.4,0,1192.4,Cash on Delivery,Mobile App,Direct,9,5,No
+ORD00897,CUST0202,16/03/2025,35,Male,Bengaluru,Regular,Books,Fiction Novel,1,358.25,15,304.51,Net Banking,Mobile Browser,Email Campaign,1,4,No
+ORD00898,CUST0339,19/12/2025,54,Female,Delhi,Regular,Home & Kitchen,Bedsheet Set,1,1083.43,20,866.74,Cash on Delivery,Website,Referral,9,5,No
+ORD00899,CUST0166,28/05/2025,33,Other,Nashik,Regular,Books,Fiction Novel,1,335.65,5,318.87,Debit Card,Mobile App,Email Campaign,4,4,No
+ORD00900,CUST0152,07/04/2025,30,Other,Bengaluru,Silver,Books,Business Book,1,618.9,10,557.01,Net Banking,Website,Social Media,3,5,No
+ORD00901,CUST0332,07/05/2025,49,Male,Nashik,Regular,Beauty,Sunscreen,1,529.5,5,503.02,Debit Card,Mobile Browser,Direct,6,3,No
+ORD00902,CUST0254,12/07/2025,47,Other,Jaipur,Gold,Books,Exam Guide,1,568.32,5,539.9,Net Banking,Mobile Browser,Direct,7,2,No
+ORD00903,CUST0063,01/11/2025,41,Female,Pune,Gold,Clothing,Formal Shirt,1,1292.32,25,969.24,Debit Card,Mobile App,Referral,7,1,No
+ORD00904,CUST0173,05/08/2025,57,Other,Amravati,Regular,Books,Exam Guide,1,506.6,15,430.61,Credit Card,Mobile App,Social Media,1,1,No
+ORD00905,CUST0088,12/01/2025,42,Female,Chennai,Silver,Books,Exam Guide,3,537.78,0,1613.34,Credit Card,Mobile App,Referral,6,5,No
+ORD00906,CUST0113,28/07/2025,35,Female,Pune,Regular,Books,Exam Guide,2,510.07,0,1020.14,Debit Card,Website,Referral,8,4,No
+ORD00907,CUST0315,29/07/2025,42,Female,Chennai,Gold,Books,Business Book,1,570.65,15,485.05,Credit Card,Mobile Browser,Direct,8,3,No
+ORD00908,CUST0040,15/08/2025,56,Other,Hyderabad,Regular,Beauty,Moisturizer,1,424.11,10,381.7,Cash on Delivery,Mobile App,Social Media,6,3,No
+ORD00909,CUST0289,29/04/2025,33,Other,Mumbai,Regular,Home & Kitchen,Cookware Set,1,1813.98,5,1723.28,UPI,Website,Referral,8,5,No
+ORD00910,CUST0138,06/08/2025,41,Male,Delhi,Regular,Home & Kitchen,Cookware Set,1,1915.22,15,1627.94,Credit Card,Mobile Browser,Referral,5,4,No
+ORD00911,CUST0284,28/04/2025,21,Male,Mumbai,Silver,Books,Programming Book,2,780.79,5,1483.5,Debit Card,Website,Social Media,3,2,No
+ORD00912,CUST0119,28/04/2025,23,Other,Pune,Silver,Home & Kitchen,Water Bottle,3,432.57,20,1038.17,Credit Card,Website,Referral,3,4,No
+ORD00913,CUST0052,11/04/2025,35,Female,Chennai,Regular,Beauty,Hair Dryer,3,1427.96,15,3641.3,Cash on Delivery,Mobile Browser,Email Campaign,2,2,No
+ORD00914,CUST0011,16/06/2025,50,Other,Pune,Regular,Clothing,Jeans,1,1505.76,15,1279.9,Credit Card,Mobile App,Direct,5,4,No
+ORD00915,CUST0083,23/05/2025,58,Other,Pune,Regular,Clothing,Jeans,1,1654.36,5,1571.64,Cash on Delivery,Mobile App,Organic Search,8,1,No
+ORD00916,CUST0332,09/10/2025,51,Male,Jaipur,Silver,Home & Kitchen,Bedsheet Set,1,1108.57,15,942.28,Cash on Delivery,Website,Referral,7,5,No
+ORD00917,CUST0060,16/04/2025,56,Male,Hyderabad,Regular,Beauty,Sunscreen,1,504.97,15,429.22,Debit Card,Mobile App,Email Campaign,6,5,No
+ORD00918,CUST0155,17/03/2025,43,Female,Nagpur,Regular,Beauty,Sunscreen,2,473.71,15,805.31,Credit Card,Website,Email Campaign,3,4,No
+ORD00919,CUST0075,26/08/2025,58,Female,Amravati,Regular,Beauty,Hair Dryer,1,1503.52,20,1202.82,Debit Card,Website,Direct,1,3,No
+ORD00920,CUST0260,02/09/2025,28,Female,Mumbai,Regular,Beauty,Face Wash,1,244.51,10,220.06,Net Banking,Website,Organic Search,8,2,No
+ORD00921,CUST0027,21/06/2025,51,Other,Mumbai,Gold,Electronics,Smart Watch,2,3141.37,5,5968.6,Cash on Delivery,Website,Referral,8,2,No
+ORD00922,CUST0074,19/06/2025,27,Female,Mumbai,Silver,Electronics,Wireless Earbuds,4,1680.72,15,5714.45,Debit Card,Website,Social Media,8,5,No
+ORD00923,CUST0291,19/10/2025,34,Female,Pune,Platinum,Electronics,Wireless Earbuds,1,1997.61,0,1997.61,Credit Card,Mobile App,Email Campaign,3,4,No
+ORD00924,CUST0176,11/12/2025,57,Other,Bengaluru,Gold,Beauty,Face Wash,1,275.33,0,275.33,Debit Card,Mobile Browser,Referral,2,5,No
+ORD00925,CUST0126,16/12/2025,32,Female,Hyderabad,Silver,Books,Exam Guide,2,534.51,0,1069.02,Debit Card,Mobile Browser,Email Campaign,9,5,No
+ORD00926,CUST0113,12/05/2025,33,Male,Nagpur,Platinum,Beauty,Hair Dryer,1,1545.26,15,1313.47,Net Banking,Mobile Browser,Email Campaign,3,4,No
+ORD00927,CUST0030,25/03/2025,45,Male,Hyderabad,Regular,Beauty,Hair Dryer,1,1459.3,0,1459.3,Cash on Delivery,Mobile App,Email Campaign,2,5,No
+ORD00928,CUST0313,22/07/2025,28,Male,Nagpur,Silver,Home & Kitchen,Mixer Grinder,1,2819.7,25,2114.77,Net Banking,Website,Organic Search,7,1,No
+ORD00929,CUST0332,08/08/2025,27,Female,Pune,Regular,Electronics,Wireless Earbuds,1,1912.02,0,1912.02,UPI,Mobile App,Email Campaign,2,5,No
+ORD00930,CUST0043,08/06/2025,20,Other,Pune,Gold,Home & Kitchen,Cookware Set,2,1746.58,0,3493.16,Credit Card,Mobile App,Direct,1,5,No
+ORD00931,CUST0237,06/02/2025,56,Male,Nagpur,Silver,Beauty,Face Wash,1,241.03,15,204.88,Net Banking,Mobile App,Direct,5,3,No
+ORD00932,CUST0157,07/12/2025,36,Other,Hyderabad,Regular,Books,Programming Book,2,634.93,20,1015.89,Credit Card,Website,Email Campaign,8,3,No
+ORD00933,CUST0230,31/01/2025,26,Female,Mumbai,Regular,Clothing,Jeans,1,1687.54,0,1687.54,Debit Card,Mobile Browser,Email Campaign,2,3,No
+ORD00934,CUST0108,26/11/2025,48,Other,Pune,Regular,Books,Programming Book,2,697.04,0,1394.08,Cash on Delivery,Mobile App,Email Campaign,9,3,No
+ORD00935,CUST0166,06/04/2025,46,Female,Bengaluru,Gold,Electronics,Wireless Earbuds,1,1957.81,5,1859.92,Cash on Delivery,Mobile Browser,Email Campaign,8,3,No
+ORD00936,CUST0072,01/08/2025,33,Other,Jaipur,Silver,Books,Programming Book,1,750.61,25,562.96,Debit Card,Mobile App,Social Media,6,3,No
+ORD00937,CUST0257,11/11/2025,30,Female,Nagpur,Regular,Beauty,Face Wash,2,259.73,15,441.54,Net Banking,Website,Referral,1,2,No
+ORD00938,CUST0234,21/08/2025,20,Male,Bengaluru,Regular,Beauty,Sunscreen,1,554.48,15,471.31,Net Banking,Mobile Browser,Organic Search,9,4,Yes
+ORD00939,CUST0154,29/04/2025,59,Female,Nashik,Silver,Beauty,Hair Dryer,3,1651.65,10,4459.46,Net Banking,Website,Direct,4,4,No
+ORD00940,CUST0039,19/08/2025,35,Other,Chennai,Platinum,Home & Kitchen,Mixer Grinder,1,2544.98,25,1908.74,UPI,Mobile Browser,Email Campaign,1,4,No
+ORD00941,CUST0200,10/10/2025,53,Other,Bengaluru,Regular,Books,Fiction Novel,1,359.67,10,323.7,Credit Card,Mobile App,Direct,2,5,No
+ORD00942,CUST0150,08/03/2025,60,Male,Hyderabad,Regular,Electronics,Bluetooth Speaker,2,2659.79,0,5319.58,Cash on Delivery,Mobile App,Social Media,5,3,Yes
+ORD00943,CUST0080,21/12/2025,25,Female,Nashik,Regular,Home & Kitchen,Mixer Grinder,2,2697.89,25,4046.84,Debit Card,Mobile App,Organic Search,2,2,No
+ORD00944,CUST0183,27/08/2025,23,Male,Nagpur,Regular,Beauty,Moisturizer,1,448.78,15,381.46,Credit Card,Mobile Browser,Email Campaign,8,1,No
+ORD00945,CUST0324,25/09/2025,40,Female,Bengaluru,Gold,Electronics,Wireless Earbuds,4,1684.27,5,6400.23,Cash on Delivery,Mobile App,Referral,9,3,No
+ORD00946,CUST0117,28/10/2025,60,Male,Chennai,Gold,Beauty,Sunscreen,1,518.32,10,466.49,Cash on Delivery,Website,Email Campaign,2,5,No
+ORD00947,CUST0213,09/01/2025,65,Female,Bengaluru,Gold,Clothing,T-Shirt,1,611.9,10,550.71,UPI,Mobile App,Organic Search,6,4,Yes
+ORD00948,CUST0017,10/10/2025,58,Male,Nashik,Regular,Books,Fiction Novel,1,351.45,10,316.31,Cash on Delivery,Website,Organic Search,6,3,No
+ORD00949,CUST0039,23/12/2025,51,Male,Mumbai,Silver,Electronics,Wireless Earbuds,3,1883.27,25,4237.36,Debit Card,Website,Organic Search,7,2,No
+ORD00950,CUST0049,26/09/2025,34,Male,Bengaluru,Gold,Electronics,Bluetooth Speaker,1,2535.83,20,2028.66,Credit Card,Mobile Browser,Social Media,2,4,No
+ORD00951,CUST0282,09/10/2025,54,Other,Chennai,Regular,Books,Fiction Novel,1,336.29,15,285.85,Net Banking,Mobile Browser,Email Campaign,2,5,No
+ORD00952,CUST0027,04/08/2025,26,Female,Mumbai,Platinum,Electronics,Power Bank,2,1090.75,20,1745.2,Net Banking,Mobile App,Organic Search,6,3,No
+ORD00953,CUST0087,16/05/2025,29,Other,Jaipur,Silver,Beauty,Face Wash,1,244.86,10,220.37,UPI,Mobile Browser,Organic Search,9,2,No
+ORD00954,CUST0140,16/12/2025,54,Other,Nashik,Silver,Beauty,Sunscreen,2,463.93,15,788.68,Credit Card,Mobile App,Direct,7,1,No
+ORD00955,CUST0316,27/07/2025,25,Other,Hyderabad,Regular,Clothing,Sneakers,1,2235.45,5,2123.68,Net Banking,Website,Organic Search,7,1,Yes
+ORD00956,CUST0128,23/10/2025,26,Other,Pune,Regular,Electronics,Power Bank,1,1277.15,10,1149.44,Credit Card,Mobile Browser,Organic Search,2,5,No
+ORD00957,CUST0008,22/10/2025,44,Female,Bengaluru,Regular,Electronics,Power Bank,1,1137.59,25,853.19,Credit Card,Mobile App,Organic Search,4,5,No
+ORD00958,CUST0075,21/05/2025,31,Male,Bengaluru,Regular,Home & Kitchen,Cookware Set,4,1868.31,10,6725.92,Credit Card,Website,Direct,4,5,No
+ORD00959,CUST0269,01/02/2025,36,Female,Hyderabad,Regular,Home & Kitchen,Bedsheet Set,1,990.74,10,891.67,Debit Card,Mobile App,Email Campaign,1,5,No
+ORD00960,CUST0231,29/09/2025,30,Other,Amravati,Gold,Home & Kitchen,Water Bottle,1,406.36,15,345.41,Cash on Delivery,Website,Social Media,8,4,No
+ORD00961,CUST0283,27/11/2025,50,Other,Nagpur,Regular,Beauty,Sunscreen,1,464.68,15,394.98,Debit Card,Mobile Browser,Email Campaign,4,5,No
+ORD00962,CUST0145,26/07/2025,34,Female,Chennai,Gold,Electronics,Bluetooth Speaker,3,2432.7,5,6933.19,Net Banking,Mobile Browser,Social Media,2,3,No
+ORD00963,CUST0100,11/10/2025,29,Female,Amravati,Silver,Beauty,Face Wash,1,226.08,15,192.17,Cash on Delivery,Website,Email Campaign,6,1,No
+ORD00964,CUST0320,17/10/2025,30,Female,Bengaluru,Regular,Books,Programming Book,2,733.15,25,1099.72,Debit Card,Website,Direct,2,4,No
+ORD00965,CUST0023,20/12/2025,31,Male,Hyderabad,Silver,Clothing,Formal Shirt,1,1293.22,10,1163.9,UPI,Mobile App,Referral,3,3,No
+ORD00966,CUST0231,19/01/2025,31,Female,Bengaluru,Platinum,Beauty,Sunscreen,1,473.6,5,449.92,Net Banking,Mobile App,Organic Search,7,3,No
+ORD00967,CUST0251,03/12/2025,31,Male,Bengaluru,Regular,Home & Kitchen,Water Bottle,1,473.21,10,425.89,Net Banking,Mobile Browser,Social Media,1,5,No
+ORD00968,CUST0050,20/08/2025,58,Other,Pune,Silver,Books,Exam Guide,1,579.26,20,463.41,Credit Card,Mobile App,Social Media,3,1,No
+ORD00969,CUST0116,09/03/2025,57,Female,Pune,Regular,Clothing,T-Shirt,2,613.01,0,1226.02,Credit Card,Website,Email Campaign,1,5,No
+ORD00970,CUST0090,13/07/2025,61,Male,Mumbai,Regular,Beauty,Sunscreen,2,541.7,0,1083.4,Credit Card,Mobile App,Organic Search,6,1,No
+ORD00971,CUST0303,17/05/2025,55,Male,Delhi,Regular,Clothing,Sneakers,1,2090.96,15,1777.32,Net Banking,Mobile Browser,Referral,9,5,No
+ORD00972,CUST0011,23/05/2025,30,Male,Amravati,Regular,Clothing,Sneakers,1,2275.7,15,1934.34,Net Banking,Website,Organic Search,4,5,No
+ORD00973,CUST0203,25/12/2025,59,Other,Nagpur,Regular,Books,Fiction Novel,2,324.76,0,649.52,Credit Card,Mobile Browser,Social Media,2,4,No
+ORD00974,CUST0048,07/02/2025,34,Male,Bengaluru,Silver,Clothing,Jeans,3,1618.96,10,4371.19,Credit Card,Mobile App,Direct,9,2,No
+ORD00975,CUST0280,15/02/2025,23,Other,Bengaluru,Regular,Beauty,Sunscreen,1,536.9,10,483.21,Debit Card,Website,Organic Search,8,2,No
+ORD00976,CUST0327,16/01/2025,55,Female,Mumbai,Silver,Electronics,Wireless Earbuds,2,1927.02,10,3468.64,Cash on Delivery,Mobile App,Direct,3,5,No
+ORD00977,CUST0345,14/01/2025,25,Other,Amravati,Gold,Books,Exam Guide,1,571.33,25,428.5,Debit Card,Mobile App,Organic Search,6,4,No
+ORD00978,CUST0148,09/09/2025,50,Other,Pune,Regular,Books,Programming Book,2,718.76,10,1293.77,Cash on Delivery,Mobile App,Referral,2,3,No
+ORD00979,CUST0265,14/05/2025,35,Other,Nagpur,Regular,Beauty,Hair Dryer,1,1547.74,0,1547.74,Net Banking,Mobile App,Social Media,7,2,No
+ORD00980,CUST0088,09/07/2025,54,Male,Pune,Silver,Beauty,Sunscreen,2,506.29,25,759.44,UPI,Mobile Browser,Direct,6,4,No
+ORD00981,CUST0009,13/10/2025,57,Other,Chennai,Regular,Electronics,Power Bank,1,1188.29,20,950.63,UPI,Mobile App,Email Campaign,6,5,No
+ORD00982,CUST0133,12/10/2025,59,Female,Chennai,Platinum,Electronics,Wireless Earbuds,3,1720.11,10,4644.3,Cash on Delivery,Mobile App,Referral,1,3,No
+ORD00983,CUST0073,24/07/2025,62,Male,Jaipur,Silver,Clothing,Sneakers,2,2070.84,10,3727.51,Credit Card,Mobile Browser,Referral,3,5,No
+ORD00984,CUST0043,08/03/2025,47,Female,Hyderabad,Regular,Home & Kitchen,Bedsheet Set,1,995.01,20,796.01,Cash on Delivery,Mobile App,Email Campaign,9,2,No
+ORD00985,CUST0350,28/04/2025,29,Male,Nashik,Platinum,Home & Kitchen,Cookware Set,3,1727.69,5,4923.92,UPI,Mobile Browser,Organic Search,6,4,No
+ORD00986,CUST0116,20/09/2025,64,Female,Bengaluru,Regular,Beauty,Hair Dryer,1,1611.39,20,1289.11,Net Banking,Mobile Browser,Social Media,9,4,No
+ORD00987,CUST0328,23/12/2025,21,Male,Nashik,Regular,Home & Kitchen,Cookware Set,2,1766.12,10,3179.02,Credit Card,Mobile App,Email Campaign,6,1,No
+ORD00988,CUST0308,24/04/2025,47,Other,Delhi,Silver,Clothing,Formal Shirt,1,1422.68,0,1422.68,UPI,Mobile Browser,Organic Search,2,2,No
+ORD00989,CUST0021,10/09/2025,44,Female,Mumbai,Platinum,Books,Programming Book,1,644.08,10,579.67,Net Banking,Mobile Browser,Direct,7,4,No
+ORD00990,CUST0107,10/10/2025,19,Female,Jaipur,Regular,Home & Kitchen,Bedsheet Set,1,1222.5,20,978,Cash on Delivery,Mobile App,Referral,9,1,No
+ORD00991,CUST0306,26/12/2025,25,Other,Hyderabad,Platinum,Clothing,T-Shirt,1,638.95,10,575.06,Net Banking,Mobile Browser,Social Media,5,5,No
+ORD00992,CUST0270,09/02/2025,58,Other,Amravati,Regular,Beauty,Moisturizer,2,409.95,20,655.92,Debit Card,Mobile App,Social Media,2,5,No
+ORD00993,CUST0311,28/07/2025,56,Other,Nagpur,Regular,Beauty,Hair Dryer,1,1358.7,0,1358.7,Cash on Delivery,Website,Email Campaign,3,5,No
+ORD00994,CUST0188,31/05/2025,58,Female,Bengaluru,Regular,Home & Kitchen,Bedsheet Set,1,1051.75,0,1051.75,Cash on Delivery,Website,Direct,9,4,No
+ORD00995,CUST0029,10/01/2025,51,Female,Bengaluru,Regular,Electronics,Wireless Earbuds,1,1671,15,1420.35,Net Banking,Mobile App,Organic Search,4,5,Yes
+ORD00996,CUST0131,19/04/2025,39,Male,Pune,Gold,Beauty,Sunscreen,2,457.99,20,732.78,Net Banking,Mobile Browser,Social Media,3,5,No
+ORD00997,CUST0269,15/10/2025,34,Male,Pune,Regular,Beauty,Face Wash,1,271.61,5,258.03,Debit Card,Mobile Browser,Organic Search,3,4,No
+ORD00998,CUST0331,08/12/2025,41,Other,Mumbai,Regular,Books,Business Book,2,585.22,0,1170.44,Debit Card,Website,Organic Search,9,1,No
+ORD00999,CUST0009,03/02/2025,63,Male,Amravati,Silver,Books,Fiction Novel,1,391.48,10,352.33,Credit Card,Website,Referral,5,4,No
+ORD01000,CUST0347,03/12/2025,61,Male,Mumbai,Gold,Books,Business Book,2,615.6,5,1169.64,Debit Card,Mobile App,Referral,9,4,No
